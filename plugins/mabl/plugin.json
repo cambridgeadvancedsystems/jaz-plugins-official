@@ -1,0 +1,16 @@
+{
+  "name": "mabl",
+  "displayName": "mabl",
+  "description": "Review automated tests and test results.",
+  "category": "developer-tools",
+  "author": "mabl",
+  "homepage": "https://www.mabl.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.mabl.com/mcp"
+    }
+  }
+}

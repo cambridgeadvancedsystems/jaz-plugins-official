@@ -1,0 +1,16 @@
+{
+  "name": "tella",
+  "displayName": "Tella",
+  "description": "Create and manage screen recordings.",
+  "category": "design",
+  "author": "Tella",
+  "homepage": "https://tella.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.tella.com/mcp"
+    }
+  }
+}

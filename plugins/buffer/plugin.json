@@ -1,0 +1,16 @@
+{
+  "name": "buffer",
+  "displayName": "Buffer",
+  "description": "Schedule social posts and review performance.",
+  "category": "marketing",
+  "author": "Buffer",
+  "homepage": "https://buffer.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.buffer.com/mcp"
+    }
+  }
+}

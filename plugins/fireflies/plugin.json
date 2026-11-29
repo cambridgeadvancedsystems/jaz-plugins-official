@@ -1,0 +1,16 @@
+{
+  "name": "fireflies",
+  "displayName": "Fireflies",
+  "description": "Search meeting transcripts and action items.",
+  "category": "meetings",
+  "author": "Fireflies AI Corp",
+  "homepage": "https://fireflies.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.fireflies.ai/mcp"
+    }
+  }
+}

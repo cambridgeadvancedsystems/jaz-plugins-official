@@ -1,0 +1,17 @@
+{
+  "name": "exa",
+  "displayName": "Exa",
+  "description": "Search the web and retrieve page content with Exa.",
+  "category": "ai",
+  "author": "Exa",
+  "homepage": "https://exa.ai/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.exa.ai/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

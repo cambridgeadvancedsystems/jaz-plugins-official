@@ -1,0 +1,16 @@
+{
+  "name": "picsart-media-studio",
+  "displayName": "Picsart Media Studio",
+  "description": "Edit images using Picsart media tools.",
+  "category": "design",
+  "author": "PicsArt, Inc.",
+  "homepage": "https://picsart.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.picsart.com/connectors/media-tools/mcp"
+    }
+  }
+}

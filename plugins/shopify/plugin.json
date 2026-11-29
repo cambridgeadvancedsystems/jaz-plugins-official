@@ -1,0 +1,17 @@
+{
+  "name": "shopify",
+  "displayName": "Shopify",
+  "description": "Look up Shopify setup information and onboarding guidance.",
+  "category": "commerce",
+  "author": "Shopify",
+  "homepage": "https://www.shopify.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://setup.shopify.com/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

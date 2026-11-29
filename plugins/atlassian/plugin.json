@@ -1,0 +1,16 @@
+{
+  "name": "atlassian",
+  "displayName": "Atlassian",
+  "description": "Search Jira issues, Confluence pages and other Atlassian work.",
+  "category": "developer-tools",
+  "author": "Atlassian",
+  "homepage": "https://atlassian.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    }
+  }
+}

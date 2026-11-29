@@ -1,0 +1,16 @@
+{
+  "name": "braze",
+  "displayName": "Braze",
+  "description": "Work with customer engagement and messaging campaigns.",
+  "category": "marketing",
+  "author": "Braze Inc",
+  "homepage": "https://braze.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.braze.com/mcp"
+    }
+  }
+}

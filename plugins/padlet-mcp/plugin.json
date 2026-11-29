@@ -1,0 +1,16 @@
+{
+  "name": "padlet-mcp",
+  "displayName": "Padlet",
+  "description": "Create and work with collaborative boards.",
+  "category": "productivity",
+  "author": "Wallwisher, Inc.",
+  "homepage": "https://padlet.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.padlet.com/"
+    }
+  }
+}

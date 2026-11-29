@@ -1,0 +1,16 @@
+{
+  "name": "devrev",
+  "displayName": "DevRev",
+  "description": "Work with support tickets and product records.",
+  "category": "customer-support",
+  "author": "DevRev",
+  "homepage": "https://devrev.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.devrev.ai/mcp/v1"
+    }
+  }
+}

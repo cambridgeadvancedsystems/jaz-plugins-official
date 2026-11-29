@@ -1,0 +1,16 @@
+{
+  "name": "trello",
+  "displayName": "Trello",
+  "description": "Work with boards, lists and cards.",
+  "category": "productivity",
+  "author": "Trello",
+  "homepage": "https://trello.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.trello.com/v1"
+    }
+  }
+}

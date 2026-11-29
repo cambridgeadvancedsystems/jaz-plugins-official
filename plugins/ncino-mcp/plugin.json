@@ -1,0 +1,16 @@
+{
+  "name": "ncino-mcp",
+  "displayName": "nCino",
+  "description": "Work with banking workflows and account data.",
+  "category": "finance",
+  "author": "nCino",
+  "homepage": "https://www.ncino.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.ncino.com/mcp"
+    }
+  }
+}

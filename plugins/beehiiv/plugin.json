@@ -1,0 +1,16 @@
+{
+  "name": "beehiiv",
+  "displayName": "beehiiv",
+  "description": "Work with newsletter publications and audience metrics.",
+  "category": "marketing",
+  "author": "beehiiv",
+  "homepage": "https://www.beehiiv.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.beehiiv.com/mcp"
+    }
+  }
+}

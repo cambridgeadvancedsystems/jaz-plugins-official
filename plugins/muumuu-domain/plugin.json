@@ -1,0 +1,16 @@
+{
+  "name": "muumuu-domain",
+  "displayName": "MuuMuu Domain byGMO Pepabo",
+  "description": "Find domain information in GMO Pepabo's domain service.",
+  "category": "cloud",
+  "author": "GMO Pepabo, Inc.",
+  "homepage": "https://muumuu-domain.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.muumuu-domain.com/mcp"
+    }
+  }
+}

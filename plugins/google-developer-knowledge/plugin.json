@@ -1,0 +1,28 @@
+{
+  "name": "google-developer-knowledge",
+  "displayName": "Google Developer Knowledge",
+  "description": "Search official documentation for Google Cloud, Firebase, Android and Maps.",
+  "category": "developer-tools",
+  "author": "Google",
+  "homepage": "https://developers.google.com/knowledge/mcp",
+  "execution": "device",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://developerknowledge.googleapis.com/mcp",
+      "headers": {
+        "X-Goog-Api-Key": "${DEVELOPERKNOWLEDGE_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "DEVELOPERKNOWLEDGE_API_KEY",
+          "description": "Google Developer Knowledge API key",
+          "required": true,
+          "secret": true
+        }
+      ]
+    }
+  },
+  "mcpAuth": "api_key"
+}

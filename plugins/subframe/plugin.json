@@ -1,0 +1,16 @@
+{
+  "name": "subframe",
+  "displayName": "Subframe",
+  "description": "Work with interface designs and components.",
+  "category": "design",
+  "author": "Subframe",
+  "homepage": "https://subframe.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.subframe.com/mcp"
+    }
+  }
+}

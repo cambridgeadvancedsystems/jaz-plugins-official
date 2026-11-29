@@ -1,0 +1,16 @@
+{
+  "name": "ramp",
+  "displayName": "Ramp",
+  "description": "Review spend, cards and finance workflows.",
+  "category": "finance",
+  "author": "Ramp",
+  "homepage": "https://ramp.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://ramp-mcp-remote.ramp.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cb-insights",
+  "displayName": "CB Insights",
+  "description": "Research companies, markets and technology trends.",
+  "category": "data",
+  "author": "CB Insights",
+  "homepage": "https://www.cbinsights.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.cbinsights.com/"
+    }
+  }
+}

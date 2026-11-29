@@ -1,0 +1,16 @@
+{
+  "name": "checkout-com",
+  "displayName": "Checkout.com",
+  "description": "Work with payments and transaction records.",
+  "category": "finance",
+  "author": "Checkout.com",
+  "homepage": "https://www.checkout.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.checkout.com/"
+    }
+  }
+}

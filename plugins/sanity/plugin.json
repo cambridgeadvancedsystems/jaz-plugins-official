@@ -1,0 +1,16 @@
+{
+  "name": "sanity",
+  "displayName": "Sanity",
+  "description": "Query and edit structured content in Sanity.",
+  "category": "developer-tools",
+  "author": "Sanity",
+  "homepage": "https://www.sanity.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.sanity.io/"
+    }
+  }
+}

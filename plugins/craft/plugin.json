@@ -1,0 +1,16 @@
+{
+  "name": "craft",
+  "displayName": "Craft",
+  "description": "Work with Craft documents and tasks.",
+  "category": "productivity",
+  "author": "Craft Docs Ltd",
+  "homepage": "https://www.craft.do/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.craft.do/my/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cloudflare",
+  "displayName": "Cloudflare Developer Platform",
+  "description": "Manage developer platform bindings and cloud resources.",
+  "category": "cloud",
+  "author": "Cloudflare",
+  "homepage": "https://cloudflare.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://bindings.mcp.cloudflare.com/mcp"
+    }
+  }
+}

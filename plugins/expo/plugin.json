@@ -1,0 +1,16 @@
+{
+  "name": "expo",
+  "displayName": "Expo",
+  "description": "Build and troubleshoot React Native apps and EAS projects.",
+  "category": "developer-tools",
+  "author": "Expo",
+  "homepage": "https://expo.dev/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.expo.dev/mcp"
+    }
+  }
+}

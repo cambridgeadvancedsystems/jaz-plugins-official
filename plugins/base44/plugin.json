@@ -1,0 +1,22 @@
+{
+  "name": "base44",
+  "displayName": "Base44",
+  "description": "Build and manage full-stack apps in a Base44 workspace. Builder plan or higher.",
+  "category": "developer-tools",
+  "author": "Base44",
+  "homepage": "https://docs.base44.com/developers/backend/overview/mcp-server",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://app.base44.com/mcp"
+    }
+  },
+  "keywords": [
+    "sandbox",
+    "backend",
+    "full-stack",
+    "SDK"
+  ]
+}

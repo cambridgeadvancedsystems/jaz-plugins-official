@@ -1,0 +1,16 @@
+{
+  "name": "honeycomb",
+  "displayName": "Honeycomb",
+  "description": "Explore telemetry and trace application performance.",
+  "category": "developer-tools",
+  "author": "honeycomb.io",
+  "homepage": "https://www.honeycomb.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.honeycomb.io/mcp"
+    }
+  }
+}

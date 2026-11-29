@@ -1,0 +1,16 @@
+{
+  "name": "amplitude",
+  "displayName": "Amplitude",
+  "description": "Analyze product usage, audiences and experiments.",
+  "category": "analytics",
+  "author": "Amplitude",
+  "homepage": "https://amplitude.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.amplitude.com/mcp"
+    }
+  }
+}

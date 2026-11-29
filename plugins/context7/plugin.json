@@ -1,0 +1,28 @@
+{
+  "name": "context7",
+  "displayName": "Context7",
+  "description": "Look up current documentation and code examples for software libraries.",
+  "category": "developer-tools",
+  "author": "Context7",
+  "homepage": "https://context7.com/docs/resources/all-clients",
+  "execution": "device",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CONTEXT7_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "CONTEXT7_API_KEY",
+          "description": "Context7 API key",
+          "required": true,
+          "secret": true
+        }
+      ]
+    }
+  },
+  "mcpAuth": "api_key"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ringcentral-phone",
+  "displayName": "RingCentral Phone",
+  "description": "Review business phone and call logs.",
+  "category": "customer-support",
+  "author": "RingCentral, Inc.",
+  "homepage": "https://ringcentral.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.labs.ringcentral.com/ringex/phone"
+    }
+  }
+}

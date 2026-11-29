@@ -1,0 +1,17 @@
+{
+  "name": "vuetify-mcp",
+  "displayName": "Vuetify",
+  "description": "Look up Vue UI components and Vuetify examples.",
+  "category": "developer-tools",
+  "author": "Vuetify",
+  "homepage": "https://vuetifyjs.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.vuetifyjs.com/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

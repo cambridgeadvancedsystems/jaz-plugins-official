@@ -1,0 +1,16 @@
+{
+  "name": "manufact",
+  "displayName": "Manufact",
+  "description": "Work with Manufact-hosted MCP projects.",
+  "category": "developer-tools",
+  "author": "Manufact",
+  "homepage": "https://manufact.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.manufact.com/mcp"
+    }
+  }
+}

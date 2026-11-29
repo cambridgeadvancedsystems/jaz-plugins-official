@@ -1,0 +1,16 @@
+{
+  "name": "flipsnack",
+  "displayName": "Flipsnack",
+  "description": "Work with digital flipbooks and publications.",
+  "category": "design",
+  "author": "Flipsnack",
+  "homepage": "https://www.flipsnack.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.flipsnack.com/mcp"
+    }
+  }
+}

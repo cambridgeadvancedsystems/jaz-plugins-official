@@ -1,0 +1,16 @@
+{
+  "name": "tavily",
+  "displayName": "Tavily",
+  "description": "Search and retrieve web content for research.",
+  "category": "ai",
+  "author": "Tavily",
+  "homepage": "https://www.tavily.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.tavily.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "quo",
+  "displayName": "Quo",
+  "description": "Work with business phone calls and messages.",
+  "category": "customer-support",
+  "author": "Quo",
+  "homepage": "https://quo.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.quo.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "lseg-ai",
+  "displayName": "LSEG AI",
+  "description": "Explore financial markets and research data from LSEG.",
+  "category": "finance",
+  "author": "LSEG",
+  "homepage": "https://www.lseg.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.lseg.com/"
+    }
+  }
+}

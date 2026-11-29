@@ -1,0 +1,16 @@
+{
+  "name": "quartr",
+  "displayName": "Quartr",
+  "description": "Explore earnings calls and company investor materials.",
+  "category": "finance",
+  "author": "Quartr",
+  "homepage": "https://quartr.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.quartr.com/mcp"
+    }
+  }
+}

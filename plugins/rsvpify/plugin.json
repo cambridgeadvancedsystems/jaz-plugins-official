@@ -1,0 +1,16 @@
+{
+  "name": "rsvpify",
+  "displayName": "RSVPify",
+  "description": "Manage event registration and guest information.",
+  "category": "productivity",
+  "author": "RSVPify Inc.",
+  "homepage": "https://rsvpify.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.rsvpify.com/"
+    }
+  }
+}

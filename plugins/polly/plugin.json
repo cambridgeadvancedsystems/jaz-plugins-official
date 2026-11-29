@@ -1,0 +1,16 @@
+{
+  "name": "polly",
+  "displayName": "Polly",
+  "description": "Run polls and review team feedback.",
+  "category": "productivity",
+  "author": "Polly",
+  "homepage": "https://www.polly.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.polly.ai/"
+    }
+  }
+}

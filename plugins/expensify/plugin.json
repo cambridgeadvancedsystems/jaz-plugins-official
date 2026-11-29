@@ -1,0 +1,16 @@
+{
+  "name": "expensify",
+  "displayName": "Expensify",
+  "description": "Work with receipts and expense reports.",
+  "category": "finance",
+  "author": "Expensify, Inc.",
+  "homepage": "https://www.expensify.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://www.expensify.com/mcp"
+    }
+  }
+}

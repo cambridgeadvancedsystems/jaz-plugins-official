@@ -1,0 +1,16 @@
+{
+  "name": "jotform",
+  "displayName": "Jotform",
+  "description": "Work with forms and their submissions.",
+  "category": "productivity",
+  "author": "Jotform",
+  "homepage": "https://www.jotform.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.jotform.com/mcp-app"
+    }
+  }
+}

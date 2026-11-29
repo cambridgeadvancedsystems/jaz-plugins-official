@@ -1,0 +1,16 @@
+{
+  "name": "richpanel-ai",
+  "displayName": "Richpanel AI",
+  "description": "Work with ecommerce customer support workflows.",
+  "category": "customer-support",
+  "author": "Richpanel Inc",
+  "homepage": "https://richpanel.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.richpanel.com/mcp"
+    }
+  }
+}

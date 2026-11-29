@@ -1,0 +1,16 @@
+{
+  "name": "plus-ai-mcp",
+  "displayName": "Plus AI",
+  "description": "Generate and edit presentation decks.",
+  "category": "design",
+  "author": "Plus Docs, Inc.",
+  "homepage": "https://plusai.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.plusai.com/"
+    }
+  }
+}

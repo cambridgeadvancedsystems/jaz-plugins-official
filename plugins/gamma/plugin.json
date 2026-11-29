@@ -1,0 +1,16 @@
+{
+  "name": "gamma",
+  "displayName": "Gamma",
+  "description": "Create and manage presentations, documents and web pages.",
+  "category": "design",
+  "author": "Gamma",
+  "homepage": "https://gamma.app/about",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.gamma.app/mcp"
+    }
+  }
+}

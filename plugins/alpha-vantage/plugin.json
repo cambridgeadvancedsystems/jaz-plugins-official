@@ -1,0 +1,16 @@
+{
+  "name": "alpha-vantage",
+  "displayName": "Alpha Vantage",
+  "description": "Retrieve market time series and financial information.",
+  "category": "finance",
+  "author": "Alpha Vantage Inc",
+  "homepage": "https://alphavantage.co/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.alphavantage.co/mcp"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "autodesk-product-help",
+  "displayName": "Autodesk Product Help",
+  "description": "Search Autodesk product help and technical documentation.",
+  "category": "design",
+  "author": "Autodesk, Inc.",
+  "homepage": "https://www.autodesk.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://developer.api.autodesk.com/knowledge/public/v1/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

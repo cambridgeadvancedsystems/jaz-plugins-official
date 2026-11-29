@@ -1,0 +1,16 @@
+{
+  "name": "taplio",
+  "displayName": "Taplio",
+  "description": "Work with LinkedIn content and publishing workflows.",
+  "category": "marketing",
+  "author": "Taplio",
+  "homepage": "https://taplio.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.taplio.com/"
+    }
+  }
+}

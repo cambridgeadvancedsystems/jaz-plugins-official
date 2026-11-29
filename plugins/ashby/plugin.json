@@ -1,0 +1,16 @@
+{
+  "name": "ashby",
+  "displayName": "Ashby",
+  "description": "Review recruiting, candidates and hiring workflows.",
+  "category": "productivity",
+  "author": "Ashby",
+  "homepage": "https://www.ashbyhq.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.ashbyhq.com/mcp/v1"
+    }
+  }
+}

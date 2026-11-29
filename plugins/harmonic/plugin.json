@@ -1,0 +1,16 @@
+{
+  "name": "harmonic",
+  "displayName": "Harmonic",
+  "description": "Research company, funding and startup data.",
+  "category": "data",
+  "author": "Harmonic",
+  "homepage": "https://harmonic.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.api.harmonic.ai/"
+    }
+  }
+}

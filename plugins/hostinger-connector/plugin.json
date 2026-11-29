@@ -1,0 +1,16 @@
+{
+  "name": "hostinger-connector",
+  "displayName": "Hostinger",
+  "description": "Work with Hostinger hosting resources.",
+  "category": "cloud",
+  "author": "Hostinger",
+  "homepage": "https://www.hostinger.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.hostinger.com/"
+    }
+  }
+}

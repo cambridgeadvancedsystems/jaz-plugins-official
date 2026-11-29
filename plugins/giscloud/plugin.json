@@ -1,0 +1,16 @@
+{
+  "name": "giscloud",
+  "displayName": "GIS Cloud",
+  "description": "Work with mapping and GIS data.",
+  "category": "data",
+  "author": "GIS Cloud",
+  "homepage": "https://www.giscloud.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.giscloud.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "canva",
+  "displayName": "Canva",
+  "description": "Create, find and update Canva designs.",
+  "category": "design",
+  "author": "Canva",
+  "homepage": "https://canva.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.canva.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "circleback",
+  "displayName": "Circleback",
+  "description": "Search notes and transcripts from meetings.",
+  "category": "meetings",
+  "author": "Circleback",
+  "homepage": "https://circleback.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://circleback.ai/api/mcp"
+    }
+  }
+}

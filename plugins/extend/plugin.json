@@ -1,0 +1,16 @@
+{
+  "name": "extend",
+  "displayName": "Extend",
+  "description": "Extract and classify information from documents.",
+  "category": "ai",
+  "author": "Extend",
+  "homepage": "https://www.extend.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.extend.ai/mcp"
+    }
+  }
+}

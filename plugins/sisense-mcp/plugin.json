@@ -1,0 +1,16 @@
+{
+  "name": "sisense-mcp",
+  "displayName": "Sisense",
+  "description": "Work with business intelligence dashboards and data.",
+  "category": "analytics",
+  "author": "Sisense Inc.",
+  "homepage": "https://sisense.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.sisense.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "apollo",
+  "displayName": "Apollo.io",
+  "description": "Research companies and sales prospects.",
+  "category": "sales",
+  "author": "Apollo.io",
+  "homepage": "https://www.apollo.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.apollo.io/mcp"
+    }
+  }
+}

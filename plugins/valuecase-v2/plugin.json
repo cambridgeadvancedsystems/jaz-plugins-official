@@ -1,0 +1,16 @@
+{
+  "name": "valuecase-v2",
+  "displayName": "Valuecase App",
+  "description": "Manage shared buyer workspaces and sales follow-ups.",
+  "category": "sales",
+  "author": "Valuecase",
+  "homepage": "https://valuecase.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.valuecase.com/mcp"
+    }
+  }
+}

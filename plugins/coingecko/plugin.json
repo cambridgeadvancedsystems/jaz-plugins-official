@@ -1,0 +1,17 @@
+{
+  "name": "coingecko",
+  "displayName": "CoinGecko",
+  "description": "Look up digital asset prices and market data.",
+  "category": "finance",
+  "author": "Gecko Labs Pte Ltd",
+  "homepage": "https://www.coingecko.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.coingecko.com/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

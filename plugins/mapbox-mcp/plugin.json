@@ -1,0 +1,16 @@
+{
+  "name": "mapbox-mcp",
+  "displayName": "Mapbox",
+  "description": "Look up and work with geospatial data.",
+  "category": "data",
+  "author": "Mapbox",
+  "homepage": "https://www.mapbox.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.mapbox.com/mcp"
+    }
+  }
+}

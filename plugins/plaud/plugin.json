@@ -1,0 +1,16 @@
+{
+  "name": "plaud",
+  "displayName": "Plaud",
+  "description": "Work with recorded notes and transcripts.",
+  "category": "meetings",
+  "author": "Plaud",
+  "homepage": "https://www.plaud.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.plaud.ai/mcp"
+    }
+  }
+}

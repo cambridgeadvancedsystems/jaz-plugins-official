@@ -1,0 +1,16 @@
+{
+  "name": "resend",
+  "displayName": "Resend",
+  "description": "Send and manage transactional email.",
+  "category": "productivity",
+  "author": "Resend",
+  "homepage": "https://resend.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.resend.com/"
+    }
+  }
+}

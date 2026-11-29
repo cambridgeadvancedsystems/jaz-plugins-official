@@ -1,0 +1,16 @@
+{
+  "name": "twelvedata",
+  "displayName": "Twelve Data",
+  "description": "Access listed securities and financial time series.",
+  "category": "finance",
+  "author": "Twelve Data",
+  "homepage": "https://twelvedata.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.twelvedata.com/mcp"
+    }
+  }
+}

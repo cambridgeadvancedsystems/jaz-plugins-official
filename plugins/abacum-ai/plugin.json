@@ -1,0 +1,16 @@
+{
+  "name": "abacum-ai",
+  "displayName": "Abacum",
+  "description": "Analyze financial plans, budgets and forecasts.",
+  "category": "finance",
+  "author": "Abacum",
+  "homepage": "https://www.abacum.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.abacum.ai/"
+    }
+  }
+}

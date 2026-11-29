@@ -1,0 +1,16 @@
+{
+  "name": "mixpanel",
+  "displayName": "Mixpanel",
+  "description": "Analyze events, funnels and retention.",
+  "category": "analytics",
+  "author": "Mixpanel",
+  "homepage": "https://mixpanel.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.mixpanel.com/mcp"
+    }
+  }
+}

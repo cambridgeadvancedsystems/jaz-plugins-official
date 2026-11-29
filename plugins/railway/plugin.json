@@ -1,0 +1,16 @@
+{
+  "name": "railway",
+  "displayName": "Railway",
+  "description": "Inspect Railway projects, environments and services.",
+  "category": "cloud",
+  "author": "Railway",
+  "homepage": "https://railway.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.railway.com/"
+    }
+  }
+}

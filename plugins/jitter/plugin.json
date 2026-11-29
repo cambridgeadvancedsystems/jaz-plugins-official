@@ -1,0 +1,16 @@
+{
+  "name": "jitter",
+  "displayName": "Jitter",
+  "description": "Work with motion design projects and animations.",
+  "category": "design",
+  "author": "Jitter",
+  "homepage": "https://jitter.video/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.jitter.video/"
+    }
+  }
+}

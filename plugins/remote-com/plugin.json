@@ -1,0 +1,16 @@
+{
+  "name": "remote-com",
+  "displayName": "Remote",
+  "description": "Work with hiring and workforce information.",
+  "category": "productivity",
+  "author": "Remote Technology Services, Inc.",
+  "homepage": "https://remote.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.remote.com/mcp"
+    }
+  }
+}

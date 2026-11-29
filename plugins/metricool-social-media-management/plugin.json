@@ -1,0 +1,16 @@
+{
+  "name": "metricool-social-media-management",
+  "displayName": "Metricool",
+  "description": "Review social media calendars and performance.",
+  "category": "marketing",
+  "author": "Metricool",
+  "homepage": "https://metricool.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://ai.metricool.com/mcp"
+    }
+  }
+}

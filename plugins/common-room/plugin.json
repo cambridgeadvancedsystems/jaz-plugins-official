@@ -1,0 +1,16 @@
+{
+  "name": "common-room",
+  "displayName": "Common Room",
+  "description": "Explore accounts, contacts and buying signals.",
+  "category": "sales",
+  "author": "Common Room",
+  "homepage": "https://commonroom.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.commonroom.io/mcp"
+    }
+  }
+}

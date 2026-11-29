@@ -1,0 +1,16 @@
+{
+  "name": "cdata-connect-ai",
+  "displayName": "CData Connect AI",
+  "description": "Query business data through CData connections.",
+  "category": "data",
+  "author": "CData",
+  "homepage": "https://www.cdata.com/ai",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.cloud.cdata.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "polar-analytics",
+  "displayName": "Polar Analytics",
+  "description": "Analyze commerce and marketing performance.",
+  "category": "analytics",
+  "author": "Polar Analytics",
+  "homepage": "https://www.polaranalytics.com/ai/mcp",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.polaranalytics.com/mcp"
+    }
+  }
+}

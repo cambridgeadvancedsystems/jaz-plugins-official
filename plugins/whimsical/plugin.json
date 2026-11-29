@@ -1,0 +1,16 @@
+{
+  "name": "whimsical",
+  "displayName": "Whimsical",
+  "description": "Build diagrams, wireframes and collaborative boards.",
+  "category": "design",
+  "author": "Whimsical",
+  "homepage": "https://whimsical.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.whimsical.com/mcp"
+    }
+  }
+}

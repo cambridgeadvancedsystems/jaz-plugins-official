@@ -1,0 +1,16 @@
+{
+  "name": "wispr-flow",
+  "displayName": "Wispr Flow",
+  "description": "Work with dictation and writing context.",
+  "category": "productivity",
+  "author": "Wispr Flow",
+  "homepage": "https://wisprflow.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.wisprflow.ai/connect/mcp"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "clerk",
+  "displayName": "Clerk",
+  "description": "Look up Clerk identity and authentication documentation.",
+  "category": "developer-tools",
+  "author": "Clerk",
+  "homepage": "https://clerk.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.clerk.com/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

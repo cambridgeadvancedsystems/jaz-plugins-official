@@ -1,0 +1,16 @@
+{
+  "name": "orshot",
+  "displayName": "Orshot",
+  "description": "Generate images from reusable design templates.",
+  "category": "ai",
+  "author": "Orshot",
+  "homepage": "https://orshot.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.orshot.com/mcp"
+    }
+  }
+}

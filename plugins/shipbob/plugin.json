@@ -1,0 +1,16 @@
+{
+  "name": "shipbob",
+  "displayName": "ShipBob",
+  "description": "Work with fulfillment, orders and inventory data.",
+  "category": "commerce",
+  "author": "ShipBob",
+  "homepage": "https://www.shipbob.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.shipbob.com/developer-api/mcp"
+    }
+  }
+}

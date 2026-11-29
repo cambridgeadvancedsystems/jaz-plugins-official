@@ -1,0 +1,16 @@
+{
+  "name": "read-ai",
+  "displayName": "Read AI",
+  "description": "Review meeting notes, transcripts and follow-ups.",
+  "category": "meetings",
+  "author": "Read AI",
+  "homepage": "https://read.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.read.ai/mcp"
+    }
+  }
+}

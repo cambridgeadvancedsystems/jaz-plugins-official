@@ -1,0 +1,16 @@
+{
+  "name": "surveymonkey",
+  "displayName": "SurveyMonkey",
+  "description": "Create surveys and analyze feedback.",
+  "category": "productivity",
+  "author": "SurveyMonkey",
+  "homepage": "https://www.surveymonkey.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.surveymonkey.com/mcp"
+    }
+  }
+}

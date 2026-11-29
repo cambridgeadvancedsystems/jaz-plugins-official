@@ -1,0 +1,16 @@
+{
+  "name": "allium",
+  "displayName": "Allium",
+  "description": "Query blockchain datasets and analytics.",
+  "category": "data",
+  "author": "Allium Labs",
+  "homepage": "https://www.allium.so/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.allium.so/"
+    }
+  }
+}

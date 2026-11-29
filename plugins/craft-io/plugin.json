@@ -1,0 +1,16 @@
+{
+  "name": "craft-io",
+  "displayName": "Craft.io",
+  "description": "Manage product planning and roadmaps.",
+  "category": "productivity",
+  "author": "Craft.io",
+  "homepage": "https://craft.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.craft.io/mcp"
+    }
+  }
+}

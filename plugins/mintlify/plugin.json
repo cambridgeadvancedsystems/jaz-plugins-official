@@ -1,0 +1,16 @@
+{
+  "name": "mintlify",
+  "displayName": "Mintlify",
+  "description": "Search and work with developer documentation.",
+  "category": "developer-tools",
+  "author": "Mintlify",
+  "homepage": "https://mintlify.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.mintlify.com/"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "moda",
+  "displayName": "Moda - Slides and Designs",
+  "description": "Create presentation slides and visual designs.",
+  "category": "design",
+  "author": "Moda",
+  "homepage": "https://moda.app/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://agents.moda.app/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "circleci",
+  "displayName": "CircleCI",
+  "description": "Inspect CI pipelines, workflows, jobs and build failures.",
+  "category": "developer-tools",
+  "author": "CircleCI Engineering",
+  "homepage": "https://circleci.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.circleci.com/v1/mcp"
+    }
+  }
+}

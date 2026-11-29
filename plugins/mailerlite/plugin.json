@@ -1,0 +1,16 @@
+{
+  "name": "mailerlite",
+  "displayName": "MailerLite",
+  "description": "Manage email campaigns and subscribers.",
+  "category": "marketing",
+  "author": "MailerLite",
+  "homepage": "https://www.mailerlite.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.mailerlite.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "d-b-hoovers",
+  "displayName": "D&B Hoovers",
+  "description": "Research companies and sales prospects using D&B data.",
+  "category": "sales",
+  "author": "Dun & Bradstreet",
+  "homepage": "https://www.dnb.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.hoovers.dnb.com/mcp"
+    }
+  }
+}

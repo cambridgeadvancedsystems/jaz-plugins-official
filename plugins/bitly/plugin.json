@@ -1,0 +1,16 @@
+{
+  "name": "bitly",
+  "displayName": "Bitly",
+  "description": "Manage short links and inspect click data.",
+  "category": "marketing",
+  "author": "Bitly",
+  "homepage": "https://bitly.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api-ssl.bitly.com/v4/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "workable",
+  "displayName": "Workable",
+  "description": "Work with recruiting jobs and candidate records.",
+  "category": "productivity",
+  "author": "Workable",
+  "homepage": "https://www.workable.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.workable.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "teamtailor",
+  "displayName": "Teamtailor",
+  "description": "Work with job openings and recruitment records.",
+  "category": "productivity",
+  "author": "Teamtailor",
+  "homepage": "https://teamtailor.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.teamtailor.com/mcp"
+    }
+  }
+}

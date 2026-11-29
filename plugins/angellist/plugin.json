@@ -1,0 +1,16 @@
+{
+  "name": "angellist",
+  "displayName": "AngelList",
+  "description": "Work with fund and venture investment data.",
+  "category": "finance",
+  "author": "AngelList",
+  "homepage": "https://www.angellist.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.angellist.com/mcp"
+    }
+  }
+}

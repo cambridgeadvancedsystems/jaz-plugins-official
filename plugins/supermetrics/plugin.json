@@ -1,0 +1,16 @@
+{
+  "name": "supermetrics",
+  "displayName": "Supermetrics Marketing Analytics",
+  "description": "Explore marketing data across ad and analytics platforms.",
+  "category": "marketing",
+  "author": "Supermetrics",
+  "homepage": "https://supermetrics.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.supermetrics.com/mcp"
+    }
+  }
+}

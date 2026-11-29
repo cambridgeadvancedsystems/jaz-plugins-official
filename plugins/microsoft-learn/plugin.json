@@ -1,0 +1,17 @@
+{
+  "name": "microsoft-learn",
+  "displayName": "Microsoft Learn",
+  "description": "Search Microsoft documentation and programming examples.",
+  "category": "developer-tools",
+  "author": "Microsoft",
+  "homepage": "https://learn.microsoft.com/en-us/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://learn.microsoft.com/api/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

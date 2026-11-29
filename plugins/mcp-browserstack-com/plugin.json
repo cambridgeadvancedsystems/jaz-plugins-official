@@ -1,0 +1,16 @@
+{
+  "name": "mcp-browserstack-com",
+  "displayName": "BrowserStack",
+  "description": "Review browser and device testing workflows.",
+  "category": "developer-tools",
+  "author": "BrowserStack",
+  "homepage": "https://browserstack.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.browserstack.com/mcp"
+    }
+  }
+}

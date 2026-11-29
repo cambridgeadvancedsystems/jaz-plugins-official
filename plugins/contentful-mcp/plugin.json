@@ -1,0 +1,16 @@
+{
+  "name": "contentful-mcp",
+  "displayName": "Contentful",
+  "description": "Read and update content models and entries.",
+  "category": "developer-tools",
+  "author": "Contentful Inc.",
+  "homepage": "https://www.contentful.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.contentful.com/mcp"
+    }
+  }
+}

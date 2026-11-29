@@ -1,0 +1,16 @@
+{
+  "name": "navan",
+  "displayName": "Navan",
+  "description": "Work with travel and expense records.",
+  "category": "finance",
+  "author": "Navan",
+  "homepage": "https://navan.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.navan.com/mcp"
+    }
+  }
+}

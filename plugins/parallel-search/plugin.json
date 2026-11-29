@@ -1,0 +1,17 @@
+{
+  "name": "parallel-search",
+  "displayName": "Parallel Search",
+  "description": "Search the web with Parallel's research API.",
+  "category": "ai",
+  "author": "Parallel Web Systems",
+  "homepage": "https://parallel.ai/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://search.parallel.ai/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

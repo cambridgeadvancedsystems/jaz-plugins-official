@@ -1,0 +1,16 @@
+{
+  "name": "grain",
+  "displayName": "Grain",
+  "description": "Find call recordings and conversation highlights.",
+  "category": "meetings",
+  "author": "Grain",
+  "homepage": "https://grain.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.grain.com/_/mcp"
+    }
+  }
+}

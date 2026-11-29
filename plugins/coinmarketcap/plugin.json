@@ -1,0 +1,16 @@
+{
+  "name": "coinmarketcap",
+  "displayName": "CoinMarketCap",
+  "description": "Look up cryptocurrency market data.",
+  "category": "finance",
+  "author": "CoinMarketCap",
+  "homepage": "https://coinmarketcap.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.coinmarketcap.com/mcp"
+    }
+  }
+}

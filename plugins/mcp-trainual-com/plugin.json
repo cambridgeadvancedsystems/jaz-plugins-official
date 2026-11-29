@@ -1,0 +1,16 @@
+{
+  "name": "mcp-trainual-com",
+  "displayName": "Trainual",
+  "description": "Look up company processes and training material.",
+  "category": "productivity",
+  "author": "Trainual",
+  "homepage": "https://trainual.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.trainual.com/"
+    }
+  }
+}

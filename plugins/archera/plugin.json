@@ -1,0 +1,16 @@
+{
+  "name": "archera",
+  "displayName": "Archera",
+  "description": "Analyze cloud spend and commitment coverage.",
+  "category": "cloud",
+  "author": "Archera.ai",
+  "homepage": "https://archera.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.archera.ai/mcp"
+    }
+  }
+}

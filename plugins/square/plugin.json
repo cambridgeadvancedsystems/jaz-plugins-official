@@ -1,0 +1,16 @@
+{
+  "name": "square",
+  "displayName": "Square",
+  "description": "Work with commerce, payments and customer records.",
+  "category": "finance",
+  "author": "Square, Inc.",
+  "homepage": "https://squareup.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.squareup.com/mcp"
+    }
+  }
+}

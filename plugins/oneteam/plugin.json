@@ -1,0 +1,16 @@
+{
+  "name": "oneteam",
+  "displayName": "Oneteam",
+  "description": "Work with employee communications and team resources.",
+  "category": "productivity",
+  "author": "Oneteam",
+  "homepage": "https://www.oneteam.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.oneteam.io/mcp"
+    }
+  }
+}

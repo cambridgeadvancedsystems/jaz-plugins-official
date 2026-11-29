@@ -1,0 +1,16 @@
+{
+  "name": "zapier",
+  "displayName": "Zapier",
+  "description": "Connect workflows that span multiple apps.",
+  "category": "productivity",
+  "author": "Zapier",
+  "homepage": "https://zapier.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.zapier.com/api/v1/connect"
+    }
+  }
+}

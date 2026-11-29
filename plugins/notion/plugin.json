@@ -1,0 +1,16 @@
+{
+  "name": "notion",
+  "displayName": "Notion",
+  "description": "Search and update pages, databases and workspace content.",
+  "category": "productivity",
+  "author": "Notion",
+  "homepage": "https://notion.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp"
+    }
+  }
+}

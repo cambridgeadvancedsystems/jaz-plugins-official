@@ -1,0 +1,16 @@
+{
+  "name": "vercel",
+  "displayName": "Vercel",
+  "description": "Inspect projects and deployments on Vercel.",
+  "category": "cloud",
+  "author": "Vercel",
+  "homepage": "https://vercel.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.vercel.com/"
+    }
+  }
+}

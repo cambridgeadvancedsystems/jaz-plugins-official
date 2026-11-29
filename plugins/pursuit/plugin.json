@@ -1,0 +1,16 @@
+{
+  "name": "pursuit",
+  "displayName": "Pursuit",
+  "description": "Work with public-sector opportunity research.",
+  "category": "sales",
+  "author": "Pursuit Markets Inc",
+  "homepage": "https://pursuit.us/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.pursuit.us/mcp"
+    }
+  }
+}

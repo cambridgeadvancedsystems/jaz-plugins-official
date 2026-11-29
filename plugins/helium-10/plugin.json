@@ -1,0 +1,16 @@
+{
+  "name": "helium-10",
+  "displayName": "Helium 10",
+  "description": "Research ecommerce keywords and product listings.",
+  "category": "marketing",
+  "author": "Helium 10",
+  "homepage": "https://www.helium10.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.helium10.com/mcp"
+    }
+  }
+}

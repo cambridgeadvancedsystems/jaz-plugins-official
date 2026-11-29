@@ -1,0 +1,16 @@
+{
+  "name": "evernote",
+  "displayName": "Evernote",
+  "description": "Search and organize notes and notebooks.",
+  "category": "productivity",
+  "author": "Evernote",
+  "homepage": "https://evernote.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.evernote.com/mcp"
+    }
+  }
+}

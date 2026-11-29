@@ -1,0 +1,17 @@
+{
+  "name": "wolfram",
+  "displayName": "Wolfram",
+  "description": "Query computational knowledge and mathematical results.",
+  "category": "ai",
+  "author": "Wolfram Research",
+  "homepage": "https://www.wolfram.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://agenttools.wolfram.com/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

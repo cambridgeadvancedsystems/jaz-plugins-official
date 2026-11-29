@@ -1,0 +1,16 @@
+{
+  "name": "agility-cms",
+  "displayName": "Agility CMS",
+  "description": "Work with digital content and content models.",
+  "category": "developer-tools",
+  "author": "Agility CMS",
+  "homepage": "https://agilitycms.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.agilitycms.com/api/mcp"
+    }
+  }
+}

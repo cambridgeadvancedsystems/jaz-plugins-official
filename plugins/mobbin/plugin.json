@@ -1,0 +1,16 @@
+{
+  "name": "mobbin",
+  "displayName": "Mobbin",
+  "description": "Find mobile and web interface design references.",
+  "category": "design",
+  "author": "Mobbin",
+  "homepage": "https://mobbin.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.mobbin.com/mcp"
+    }
+  }
+}

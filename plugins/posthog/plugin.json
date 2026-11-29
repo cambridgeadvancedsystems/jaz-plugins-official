@@ -1,0 +1,16 @@
+{
+  "name": "posthog",
+  "displayName": "PostHog",
+  "description": "Analyze product activity, feature flags and experiments.",
+  "category": "analytics",
+  "author": "PostHog",
+  "homepage": "https://posthog.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.posthog.com/mcp"
+    }
+  }
+}

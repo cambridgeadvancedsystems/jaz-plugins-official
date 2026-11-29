@@ -1,0 +1,16 @@
+{
+  "name": "workos",
+  "displayName": "WorkOS",
+  "description": "Look up identity integration docs and manage WorkOS resources.",
+  "category": "developer-tools",
+  "author": "WorkOS",
+  "homepage": "https://workos.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.workos.com/mcp"
+    }
+  }
+}

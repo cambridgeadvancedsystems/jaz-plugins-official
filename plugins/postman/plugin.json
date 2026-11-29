@@ -1,0 +1,16 @@
+{
+  "name": "postman",
+  "displayName": "Postman",
+  "description": "Work with Postman workspaces, collections and API requests.",
+  "category": "developer-tools",
+  "author": "Postman, Inc.",
+  "homepage": "https://www.postman.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.postman.com/minimal"
+    }
+  }
+}

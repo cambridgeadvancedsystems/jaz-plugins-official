@@ -1,0 +1,16 @@
+{
+  "name": "pitchbook",
+  "displayName": "PitchBook",
+  "description": "Research companies, funds, investments and deal activity.",
+  "category": "finance",
+  "author": "PitchBook",
+  "homepage": "https://www.pitchbook.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://premium.mcp.pitchbook.com/mcp"
+    }
+  }
+}

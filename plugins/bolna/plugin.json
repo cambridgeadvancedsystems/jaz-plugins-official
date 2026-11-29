@@ -1,0 +1,16 @@
+{
+  "name": "bolna",
+  "displayName": "bolna",
+  "description": "Work with voice agent workflows and call data.",
+  "category": "ai",
+  "author": "Bolna",
+  "homepage": "https://bolna.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.bolna.ai/api/connector/mcp"
+    }
+  }
+}

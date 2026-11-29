@@ -1,0 +1,16 @@
+{
+  "name": "datahub",
+  "displayName": "DataHub",
+  "description": "Search datasets, lineage and data catalog metadata.",
+  "category": "data",
+  "author": "Acryl Data, Inc.",
+  "homepage": "https://datahub.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.datahub.com/mcp"
+    }
+  }
+}

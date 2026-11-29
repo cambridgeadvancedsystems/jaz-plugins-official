@@ -1,0 +1,16 @@
+{
+  "name": "tana",
+  "displayName": "Tana",
+  "description": "Find and organize structured notes and tasks.",
+  "category": "productivity",
+  "author": "Tana Labs, Inc.",
+  "homepage": "https://tana.inc/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://home.tana.inc/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "meltwater",
+  "displayName": "Meltwater",
+  "description": "Monitor media coverage and social conversations.",
+  "category": "marketing",
+  "author": "Meltwater",
+  "homepage": "https://www.meltwater.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.meltwater.com/v2/mcp"
+    }
+  }
+}

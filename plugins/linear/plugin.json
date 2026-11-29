@@ -1,0 +1,16 @@
+{
+  "name": "linear",
+  "displayName": "Linear",
+  "description": "Manage issues, projects and team planning.",
+  "category": "productivity",
+  "author": "Linear (Linear Orbit, Inc.)",
+  "homepage": "https://linear.app/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.linear.app/mcp"
+    }
+  }
+}

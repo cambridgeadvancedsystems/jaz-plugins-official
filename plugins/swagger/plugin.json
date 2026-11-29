@@ -1,0 +1,16 @@
+{
+  "name": "swagger",
+  "displayName": "Swagger",
+  "description": "Work with API definitions and projects in Swagger.",
+  "category": "developer-tools",
+  "author": "SmartBear",
+  "homepage": "https://smartbear.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://swagger.mcp.smartbear.com/mcp"
+    }
+  }
+}

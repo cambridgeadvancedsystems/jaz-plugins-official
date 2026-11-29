@@ -1,0 +1,16 @@
+{
+  "name": "typefully",
+  "displayName": "Typefully - Social Media Scheduler",
+  "description": "Draft, schedule and analyze social media posts.",
+  "category": "marketing",
+  "author": "Typefully",
+  "homepage": "https://typefully.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.typefully.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "framer",
+  "displayName": "Framer",
+  "description": "Build and manage content for Framer sites.",
+  "category": "design",
+  "author": "Framer",
+  "homepage": "https://www.framer.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.framer.com/mcp"
+    }
+  }
+}

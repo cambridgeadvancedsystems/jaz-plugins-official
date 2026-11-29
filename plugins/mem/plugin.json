@@ -1,0 +1,16 @@
+{
+  "name": "mem",
+  "displayName": "Mem",
+  "description": "Search and work with notes in Mem.",
+  "category": "productivity",
+  "author": "Mem Labs, Inc.",
+  "homepage": "https://get.mem.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.mem.ai/mcp"
+    }
+  }
+}

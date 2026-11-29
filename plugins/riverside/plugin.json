@@ -1,0 +1,16 @@
+{
+  "name": "riverside",
+  "displayName": "Riverside",
+  "description": "Work with recording projects and media.",
+  "category": "meetings",
+  "author": "Riverside",
+  "homepage": "https://riverside.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.riverside.com/mcp"
+    }
+  }
+}

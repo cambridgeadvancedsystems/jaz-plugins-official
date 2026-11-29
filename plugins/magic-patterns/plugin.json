@@ -1,0 +1,16 @@
+{
+  "name": "magic-patterns",
+  "displayName": "Magic Patterns",
+  "description": "Explore interface designs and prototype product ideas.",
+  "category": "design",
+  "author": "Magic Patterns",
+  "homepage": "https://www.magicpatterns.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.magicpatterns.com/mcp"
+    }
+  }
+}

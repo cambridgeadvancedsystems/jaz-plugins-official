@@ -1,0 +1,16 @@
+{
+  "name": "productboard",
+  "displayName": "Productboard",
+  "description": "Work with product feedback, features and roadmaps.",
+  "category": "productivity",
+  "author": "Productboard",
+  "homepage": "https://productboard.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.productboard.com/"
+    }
+  }
+}

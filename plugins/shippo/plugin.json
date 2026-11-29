@@ -1,0 +1,16 @@
+{
+  "name": "shippo",
+  "displayName": "Shippo",
+  "description": "Work with shipping information and labels.",
+  "category": "commerce",
+  "author": "Shippo",
+  "homepage": "https://shippo.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.shippo.com/"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "motherduck",
+  "displayName": "MotherDuck",
+  "description": "Query analytical datasets using MotherDuck.",
+  "category": "data",
+  "author": "MotherDuck Corporation",
+  "homepage": "https://motherduck.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.motherduck.com/mcp"
+    }
+  }
+}

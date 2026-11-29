@@ -1,0 +1,16 @@
+{
+  "name": "gem",
+  "displayName": "Gem",
+  "description": "Work with recruiting records and talent pipelines.",
+  "category": "productivity",
+  "author": "Gem",
+  "homepage": "https://www.gem.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.gem.com/mcp"
+    }
+  }
+}

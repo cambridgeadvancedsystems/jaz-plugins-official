@@ -1,0 +1,16 @@
+{
+  "name": "xtiles",
+  "displayName": "xTiles",
+  "description": "Work with visual notes and project workspaces.",
+  "category": "productivity",
+  "author": "XTILES INC.",
+  "homepage": "https://xtiles.app/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.xtiles.app/mcp"
+    }
+  }
+}

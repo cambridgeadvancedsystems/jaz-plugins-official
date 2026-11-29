@@ -1,0 +1,16 @@
+{
+  "name": "tactiq",
+  "displayName": "Tactiq",
+  "description": "Work with meeting transcripts and follow-up items.",
+  "category": "meetings",
+  "author": "Tactiq",
+  "homepage": "https://tactiq.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.tactiq.io/"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "coefficient",
+  "displayName": "Coefficient SuperAgent",
+  "description": "Work with connected spreadsheet data and reports.",
+  "category": "data",
+  "author": "Coefficient",
+  "homepage": "https://coefficient.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://superagent.app.coefficient.io/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "wix",
+  "displayName": "Wix",
+  "description": "Work with Wix site content and business tools.",
+  "category": "design",
+  "author": "Wix",
+  "homepage": "https://www.wix.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.wix.com/mcp"
+    }
+  }
+}

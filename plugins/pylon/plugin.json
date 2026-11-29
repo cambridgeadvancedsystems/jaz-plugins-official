@@ -1,0 +1,16 @@
+{
+  "name": "pylon",
+  "displayName": "Pylon",
+  "description": "Find B2B customer issues and conversations.",
+  "category": "customer-support",
+  "author": "Pylon",
+  "homepage": "https://www.usepylon.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.usepylon.com/"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "close",
+  "displayName": "Close",
+  "description": "Manage sales contacts, leads and activity.",
+  "category": "crm",
+  "author": "Close",
+  "homepage": "https://www.close.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.close.com/mcp"
+    }
+  }
+}

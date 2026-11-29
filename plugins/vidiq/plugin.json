@@ -1,0 +1,16 @@
+{
+  "name": "vidiq",
+  "displayName": "vidIQ",
+  "description": "Research YouTube content performance and opportunities.",
+  "category": "marketing",
+  "author": "vidIQ",
+  "homepage": "https://vidiq.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.vidiq.com/mcp"
+    }
+  }
+}

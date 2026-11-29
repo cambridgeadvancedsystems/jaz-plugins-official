@@ -1,0 +1,16 @@
+{
+  "name": "seamless",
+  "displayName": "Seamless",
+  "description": "Research companies and sales prospects.",
+  "category": "sales",
+  "author": "Seamless",
+  "homepage": "https://seamless.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.seamless.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "hyperframes",
+  "displayName": "HyperFrames by HeyGen",
+  "description": "Build and edit HTML-based video compositions.",
+  "category": "design",
+  "author": "HeyGen Technologies",
+  "homepage": "https://www.heygen.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.heygen.com/mcp/hyperframes"
+    }
+  }
+}

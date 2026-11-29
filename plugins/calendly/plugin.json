@@ -1,0 +1,16 @@
+{
+  "name": "calendly",
+  "displayName": "Calendly",
+  "description": "Look up scheduling links and event information.",
+  "category": "productivity",
+  "author": "Calendly",
+  "homepage": "https://calendly.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.calendly.com/"
+    }
+  }
+}

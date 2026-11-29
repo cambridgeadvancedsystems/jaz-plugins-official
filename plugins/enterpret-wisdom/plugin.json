@@ -1,0 +1,16 @@
+{
+  "name": "enterpret-wisdom",
+  "displayName": "Enterpret",
+  "description": "Search and analyze customer feedback.",
+  "category": "customer-support",
+  "author": "Enterpret Inc",
+  "homepage": "https://enterpret.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://wisdom-api.enterpret.com/server/mcp"
+    }
+  }
+}

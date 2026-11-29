@@ -1,0 +1,16 @@
+{
+  "name": "motion",
+  "displayName": "Motion Creative Analytics",
+  "description": "Analyze paid media creative performance.",
+  "category": "analytics",
+  "author": "Motion Creative Analytics",
+  "homepage": "https://motionapp.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://projects.motionapp.com/mcp"
+    }
+  }
+}

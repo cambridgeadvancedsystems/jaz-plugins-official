@@ -1,0 +1,16 @@
+{
+  "name": "rootly",
+  "displayName": "Rootly",
+  "description": "Review incident response workflows and on-call context.",
+  "category": "developer-tools",
+  "author": "Rootly",
+  "homepage": "https://rootly.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.rootly.com/mcp"
+    }
+  }
+}

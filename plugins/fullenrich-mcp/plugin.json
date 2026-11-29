@@ -1,0 +1,16 @@
+{
+  "name": "fullenrich-mcp",
+  "displayName": "FullEnrich",
+  "description": "Enrich B2B prospect contact records.",
+  "category": "sales",
+  "author": "FullEnrich",
+  "homepage": "https://fullenrich.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.fullenrich.com/mcp"
+    }
+  }
+}

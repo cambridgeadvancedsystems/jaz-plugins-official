@@ -1,0 +1,16 @@
+{
+  "name": "local-falcon",
+  "displayName": "Local Falcon",
+  "description": "Track local search ranking performance.",
+  "category": "marketing",
+  "author": "Local Falcon",
+  "homepage": "https://www.localfalcon.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.localfalcon.com/"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "tally",
+  "displayName": "Tally",
+  "description": "Work with forms and review responses.",
+  "category": "productivity",
+  "author": "Tally Forms",
+  "homepage": "https://tally.so/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.tally.so/mcp"
+    }
+  }
+}

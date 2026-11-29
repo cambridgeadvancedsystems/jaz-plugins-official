@@ -1,0 +1,16 @@
+{
+  "name": "chartmogul",
+  "displayName": "ChartMogul",
+  "description": "Analyze subscription revenue and customer retention metrics.",
+  "category": "finance",
+  "author": "ChartMogul",
+  "homepage": "https://chartmogul.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.chartmogul.com/"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "squarespace",
+  "displayName": "Squarespace",
+  "description": "Explore website and commerce setup guidance.",
+  "category": "commerce",
+  "author": "Squarespace",
+  "homepage": "https://www.squarespace.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.squarespace.com/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

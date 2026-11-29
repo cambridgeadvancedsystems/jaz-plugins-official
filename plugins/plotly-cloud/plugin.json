@@ -1,0 +1,16 @@
+{
+  "name": "plotly-cloud",
+  "displayName": "Plotly Cloud",
+  "description": "Work with Plotly analytics projects and visualizations.",
+  "category": "analytics",
+  "author": "Plotly",
+  "homepage": "https://plotly.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://cloud.plotly.com/_mcp"
+    }
+  }
+}

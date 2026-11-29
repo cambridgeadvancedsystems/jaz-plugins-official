@@ -1,0 +1,16 @@
+{
+  "name": "usertesting",
+  "displayName": "UserTesting",
+  "description": "Search user research and customer feedback.",
+  "category": "analytics",
+  "author": "UserTesting Inc",
+  "homepage": "https://usertesting.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://ai.usertesting.com/mcp"
+    }
+  }
+}

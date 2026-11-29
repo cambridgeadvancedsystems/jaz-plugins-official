@@ -1,0 +1,16 @@
+{
+  "name": "fastmail",
+  "displayName": "Fastmail",
+  "description": "Work with email using Fastmail.",
+  "category": "productivity",
+  "author": "Fastmail",
+  "homepage": "https://fastmail.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.fastmail.com/mcp"
+    }
+  }
+}

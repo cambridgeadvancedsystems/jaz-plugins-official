@@ -1,0 +1,16 @@
+{
+  "name": "intercom",
+  "displayName": "Intercom",
+  "description": "Work with customer conversations and support content.",
+  "category": "customer-support",
+  "author": "Intercom",
+  "homepage": "https://intercom.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.intercom.com/mcp"
+    }
+  }
+}

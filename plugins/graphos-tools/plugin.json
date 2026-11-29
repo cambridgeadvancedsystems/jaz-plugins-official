@@ -1,0 +1,17 @@
+{
+  "name": "graphos-tools",
+  "displayName": "Apollo GraphOS",
+  "description": "Work with Apollo GraphQL schemas and graphs.",
+  "category": "developer-tools",
+  "author": "Apollo GraphQL",
+  "homepage": "https://www.apollographql.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.apollographql.com/"
+    }
+  },
+  "mcpAuth": "public"
+}

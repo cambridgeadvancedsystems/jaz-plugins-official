@@ -1,0 +1,16 @@
+{
+  "name": "splice",
+  "displayName": "Splice",
+  "description": "Find music samples and sounds for creative projects.",
+  "category": "design",
+  "author": "Splice",
+  "homepage": "https://splice.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.splice.com/mcp"
+    }
+  }
+}

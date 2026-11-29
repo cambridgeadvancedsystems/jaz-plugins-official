@@ -1,0 +1,16 @@
+{
+  "name": "datagpt-prophecy",
+  "displayName": "Prophecy DataGPT",
+  "description": "Query data through Prophecy DataGPT.",
+  "category": "data",
+  "author": "Prophecy",
+  "homepage": "https://www.prophecy.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://app.prophecy.ai/datagpt/mcp"
+    }
+  }
+}

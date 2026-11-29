@@ -1,0 +1,16 @@
+{
+  "name": "clay",
+  "displayName": "Clay",
+  "description": "Enrich accounts and contacts for go-to-market workflows.",
+  "category": "sales",
+  "author": "Clay",
+  "homepage": "https://clay.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.clay.com/v3/mcp"
+    }
+  }
+}

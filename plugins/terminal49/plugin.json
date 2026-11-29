@@ -1,0 +1,16 @@
+{
+  "name": "terminal49",
+  "displayName": "Terminal49",
+  "description": "Track ocean shipments and freight events.",
+  "category": "commerce",
+  "author": "Terminal49, Inc.",
+  "homepage": "https://terminal49.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.terminal49.com/"
+    }
+  }
+}

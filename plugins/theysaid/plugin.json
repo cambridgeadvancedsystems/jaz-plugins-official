@@ -1,0 +1,16 @@
+{
+  "name": "theysaid",
+  "displayName": "Theysaid",
+  "description": "Analyze survey responses and customer feedback.",
+  "category": "analytics",
+  "author": "Theysaid",
+  "homepage": "https://www.theysaid.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://ai.theysaid.io/api/mcp"
+    }
+  }
+}

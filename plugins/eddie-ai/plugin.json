@@ -1,0 +1,16 @@
+{
+  "name": "eddie-ai",
+  "displayName": "Eddie AI",
+  "description": "Assemble video edits and find moments in footage.",
+  "category": "design",
+  "author": "Press Play Labs, Inc.",
+  "homepage": "https://heyeddie.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.heyeddie.ai/api/mcp"
+    }
+  }
+}

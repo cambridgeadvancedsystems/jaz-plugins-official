@@ -1,0 +1,16 @@
+{
+  "name": "adobe-workfront",
+  "displayName": "Adobe Workfront",
+  "description": "Manage projects, work requests and collaboration.",
+  "category": "productivity",
+  "author": "Adobe",
+  "homepage": "https://business.adobe.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.workfront.adobe.com/mcp/v1/workfront"
+    }
+  }
+}

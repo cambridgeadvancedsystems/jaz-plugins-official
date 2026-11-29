@@ -1,0 +1,28 @@
+{
+  "name": "firecrawl",
+  "displayName": "Firecrawl",
+  "description": "Search and extract structured information from web pages.",
+  "category": "ai",
+  "author": "Firecrawl",
+  "homepage": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "execution": "device",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.firecrawl.dev/v2/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FIRECRAWL_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "FIRECRAWL_API_KEY",
+          "description": "Firecrawl API key",
+          "required": true,
+          "secret": true
+        }
+      ]
+    }
+  },
+  "mcpAuth": "api_key"
+}

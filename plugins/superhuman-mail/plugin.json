@@ -1,0 +1,16 @@
+{
+  "name": "superhuman-mail",
+  "displayName": "Superhuman Mail",
+  "description": "Search and organize email in Superhuman Mail.",
+  "category": "productivity",
+  "author": "Superhuman Mail",
+  "homepage": "https://superhuman.com/products/mail",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.mail.superhuman.com/mcp"
+    }
+  }
+}

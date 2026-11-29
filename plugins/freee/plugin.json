@@ -1,0 +1,16 @@
+{
+  "name": "freee",
+  "displayName": "freee",
+  "description": "Work with Japanese accounting records and operations.",
+  "category": "finance",
+  "author": "freee K.K.",
+  "homepage": "https://corp.freee.co.jp/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.freee.co.jp/mcp"
+    }
+  }
+}

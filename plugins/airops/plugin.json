@@ -1,0 +1,16 @@
+{
+  "name": "airops",
+  "displayName": "AirOps",
+  "description": "Manage content workflows and search optimization.",
+  "category": "marketing",
+  "author": "AirOps",
+  "homepage": "https://www.airops.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://app.airops.com/mcp"
+    }
+  }
+}

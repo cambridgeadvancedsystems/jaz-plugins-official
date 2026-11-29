@@ -1,0 +1,16 @@
+{
+  "name": "readwise",
+  "displayName": "Readwise",
+  "description": "Retrieve highlights and reading notes.",
+  "category": "productivity",
+  "author": "Readwise Inc.",
+  "homepage": "https://readwise.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp2.readwise.io/mcp"
+    }
+  }
+}

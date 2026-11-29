@@ -1,0 +1,16 @@
+{
+  "name": "ifttt",
+  "displayName": "IFTTT",
+  "description": "Find and run IFTTT automations.",
+  "category": "productivity",
+  "author": "IFTTT, Inc.",
+  "homepage": "https://ifttt.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://ifttt.com/mcp"
+    }
+  }
+}

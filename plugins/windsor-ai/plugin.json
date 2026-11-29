@@ -1,0 +1,16 @@
+{
+  "name": "windsor-ai",
+  "displayName": "Windsor.ai",
+  "description": "Query cross-channel marketing and attribution data.",
+  "category": "analytics",
+  "author": "Windsor.ai",
+  "homepage": "https://windsor.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.windsor.ai/"
+    }
+  }
+}

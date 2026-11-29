@@ -1,0 +1,16 @@
+{
+  "name": "carta",
+  "displayName": "Carta",
+  "description": "Review equity and cap table information.",
+  "category": "finance",
+  "author": "Carta",
+  "homepage": "https://carta.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.app.carta.com/mcp"
+    }
+  }
+}

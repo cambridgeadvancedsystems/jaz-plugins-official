@@ -1,0 +1,16 @@
+{
+  "name": "airtable",
+  "displayName": "Airtable",
+  "description": "Work with bases, tables and records.",
+  "category": "data",
+  "author": "Airtable",
+  "homepage": "https://airtable.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.airtable.com/mcp"
+    }
+  }
+}

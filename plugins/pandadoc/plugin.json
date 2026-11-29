@@ -1,0 +1,16 @@
+{
+  "name": "pandadoc",
+  "displayName": "PandaDoc",
+  "description": "Work with proposals, documents and signatures.",
+  "category": "productivity",
+  "author": "PandaDoc",
+  "homepage": "https://www.pandadoc.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.pandadoc.com/v1/mcp"
+    }
+  }
+}

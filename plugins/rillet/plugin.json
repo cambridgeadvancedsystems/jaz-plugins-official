@@ -1,0 +1,16 @@
+{
+  "name": "rillet",
+  "displayName": "Rillet",
+  "description": "Work with accounting and finance operations.",
+  "category": "finance",
+  "author": "Rillet",
+  "homepage": "https://www.rillet.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.rillet.com/mcp"
+    }
+  }
+}

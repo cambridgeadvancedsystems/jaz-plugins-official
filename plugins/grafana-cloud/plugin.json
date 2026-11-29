@@ -1,0 +1,16 @@
+{
+  "name": "grafana-cloud",
+  "displayName": "Grafana Cloud",
+  "description": "Investigate metrics, dashboards, traces and alerts.",
+  "category": "developer-tools",
+  "author": "Grafana Labs",
+  "homepage": "https://grafana.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.grafana.com/mcp"
+    }
+  }
+}

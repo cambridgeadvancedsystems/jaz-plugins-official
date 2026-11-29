@@ -1,0 +1,16 @@
+{
+  "name": "kajabi",
+  "displayName": "Kajabi",
+  "description": "Work with online business products and content.",
+  "category": "marketing",
+  "author": "Kajabi",
+  "homepage": "https://kajabi.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.kajabi.com/mcp"
+    }
+  }
+}

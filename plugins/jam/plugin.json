@@ -1,0 +1,16 @@
+{
+  "name": "jam",
+  "displayName": "Jam",
+  "description": "Retrieve bug reports with recordings and debugging context.",
+  "category": "developer-tools",
+  "author": "Jam",
+  "homepage": "https://jam.dev/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.jam.dev/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "sybill",
+  "displayName": "Sybill",
+  "description": "Review call notes and sales follow-up workflows.",
+  "category": "sales",
+  "author": "Sybill Inc.",
+  "homepage": "https://www.sybill.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.sybill.ai/mcp"
+    }
+  }
+}

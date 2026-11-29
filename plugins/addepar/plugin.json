@@ -1,0 +1,16 @@
+{
+  "name": "addepar",
+  "displayName": "Addepar MCP",
+  "description": "Access portfolio analytics and investment reporting.",
+  "category": "finance",
+  "author": "Addepar",
+  "homepage": "https://addepar.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.addepar.com/"
+    }
+  }
+}

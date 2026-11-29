@@ -1,0 +1,16 @@
+{
+  "name": "deepl",
+  "displayName": "DeepL",
+  "description": "Translate text with DeepL.",
+  "category": "productivity",
+  "author": "DeepL",
+  "homepage": "https://deepl.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.deepl.com/v1/mcp"
+    }
+  }
+}

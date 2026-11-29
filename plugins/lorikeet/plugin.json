@@ -1,0 +1,16 @@
+{
+  "name": "lorikeet",
+  "displayName": "Lorikeet",
+  "description": "Improve support workflows and investigate support conversations.",
+  "category": "customer-support",
+  "author": "Lorikeet",
+  "homepage": "https://www.lorikeetcx.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.lorikeetcx.ai/"
+    }
+  }
+}

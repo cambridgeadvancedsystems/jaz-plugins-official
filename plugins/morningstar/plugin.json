@@ -1,0 +1,16 @@
+{
+  "name": "morningstar",
+  "displayName": "Morningstar",
+  "description": "Research investments and fund data.",
+  "category": "finance",
+  "author": "Morningstar",
+  "homepage": "https://www.morningstar.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.morningstar.com/mcp"
+    }
+  }
+}

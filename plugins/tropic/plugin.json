@@ -1,0 +1,16 @@
+{
+  "name": "tropic",
+  "displayName": "Tropic",
+  "description": "Review SaaS purchasing and supplier spend.",
+  "category": "finance",
+  "author": "Tropic",
+  "homepage": "https://www.tropicapp.io/mcp-demo",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://app.tropicapp.io/mcp"
+    }
+  }
+}

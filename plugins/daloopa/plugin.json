@@ -1,0 +1,16 @@
+{
+  "name": "daloopa",
+  "displayName": "Daloopa",
+  "description": "Retrieve company financial metrics and filings data.",
+  "category": "finance",
+  "author": "Daloopa",
+  "homepage": "https://daloopa.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.daloopa.com/server/mcp"
+    }
+  }
+}

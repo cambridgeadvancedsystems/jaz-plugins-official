@@ -1,0 +1,17 @@
+{
+  "name": "shutterstock",
+  "displayName": "Shutterstock",
+  "description": "Search stock images and creative assets.",
+  "category": "design",
+  "author": "Shutterstock",
+  "homepage": "https://www.shutterstock.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://www.shutterstock.com/cciq/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

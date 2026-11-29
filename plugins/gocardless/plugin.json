@@ -1,0 +1,16 @@
+{
+  "name": "gocardless",
+  "displayName": "GoCardless",
+  "description": "Work with bank payments and payment records.",
+  "category": "finance",
+  "author": "GoCardless",
+  "homepage": "https://gocardless.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.gocardless.com/"
+    }
+  }
+}

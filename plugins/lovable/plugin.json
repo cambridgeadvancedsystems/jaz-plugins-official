@@ -1,0 +1,16 @@
+{
+  "name": "lovable",
+  "displayName": "Lovable",
+  "description": "Create and iterate on application projects.",
+  "category": "developer-tools",
+  "author": "Lovable",
+  "homepage": "https://www.lovable.dev/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.lovable.dev/"
+    }
+  }
+}

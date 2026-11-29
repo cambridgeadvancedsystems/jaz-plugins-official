@@ -1,0 +1,17 @@
+{
+  "name": "usafacts-connector",
+  "displayName": "USAFacts",
+  "description": "Query US public statistics and government data.",
+  "category": "data",
+  "author": "USAFacts",
+  "homepage": "https://usafacts.org/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://data.mcp.usafacts.org/mcp"
+    }
+  },
+  "mcpAuth": "public"
+}

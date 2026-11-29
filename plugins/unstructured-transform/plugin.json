@@ -1,0 +1,16 @@
+{
+  "name": "unstructured-transform",
+  "displayName": "Unstructured",
+  "description": "Convert unstructured files into structured data.",
+  "category": "developer-tools",
+  "author": "Unstructured",
+  "homepage": "https://unstructured.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.transform.unstructured.io/"
+    }
+  }
+}

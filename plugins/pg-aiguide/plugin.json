@@ -1,0 +1,17 @@
+{
+  "name": "pg-aiguide",
+  "displayName": "Tiger Data Postgres Guide",
+  "description": "Look up PostgreSQL and Tiger Data development guidance.",
+  "category": "developer-tools",
+  "author": "Tiger Data",
+  "homepage": "https://tigerdata.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.tigerdata.com/docs"
+    }
+  },
+  "mcpAuth": "public"
+}

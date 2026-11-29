@@ -1,0 +1,16 @@
+{
+  "name": "webflow",
+  "displayName": "Webflow",
+  "description": "Manage Webflow sites, CMS content and publishing.",
+  "category": "design",
+  "author": "Webflow",
+  "homepage": "https://webflow.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.webflow.com/mcp"
+    }
+  }
+}

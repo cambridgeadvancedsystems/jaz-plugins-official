@@ -1,0 +1,16 @@
+{
+  "name": "guru",
+  "displayName": "Guru",
+  "description": "Search internal knowledge and reference cards.",
+  "category": "productivity",
+  "author": "Guru",
+  "homepage": "https://www.getguru.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.api.getguru.com/mcp"
+    }
+  }
+}

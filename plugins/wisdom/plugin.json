@@ -1,0 +1,16 @@
+{
+  "name": "wisdom",
+  "displayName": "WisdomAI",
+  "description": "Query business data and analytics.",
+  "category": "analytics",
+  "author": "WisdomAI",
+  "homepage": "https://www.wisdom.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.wisdom.ai/mcp"
+    }
+  }
+}

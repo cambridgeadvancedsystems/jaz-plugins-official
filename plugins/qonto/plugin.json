@@ -1,0 +1,16 @@
+{
+  "name": "qonto",
+  "displayName": "Qonto",
+  "description": "Work with business banking and account records.",
+  "category": "finance",
+  "author": "Qonto",
+  "homepage": "https://qonto.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.qonto.com/mcp"
+    }
+  }
+}

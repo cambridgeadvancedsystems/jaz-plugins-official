@@ -1,0 +1,10 @@
+{
+  "name": "supabase-skills",
+  "displayName": "Supabase Skills",
+  "description": "Apply Supabase and PostgreSQL guidance to schemas, queries and access policies.",
+  "category": "data",
+  "author": "Supabase",
+  "homepage": "https://github.com/supabase/agent-skills",
+  "execution": "cloud",
+  "privacy": "org"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "onfire",
+  "displayName": "Onfire",
+  "description": "Find accounts and sales signals in technical markets.",
+  "category": "sales",
+  "author": "Onfire",
+  "homepage": "https://onfire.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.onfire.ai/v1/mcp"
+    }
+  }
+}

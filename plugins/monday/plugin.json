@@ -1,0 +1,16 @@
+{
+  "name": "monday",
+  "displayName": "monday.com",
+  "description": "Work with monday.com boards, items and workflows.",
+  "category": "productivity",
+  "author": "monday.com",
+  "homepage": "https://monday.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.monday.com/mcp"
+    }
+  }
+}

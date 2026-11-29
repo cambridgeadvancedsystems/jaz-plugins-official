@@ -1,0 +1,16 @@
+{
+  "name": "eraser",
+  "displayName": "Eraser",
+  "description": "Create technical diagrams and architecture documentation.",
+  "category": "developer-tools",
+  "author": "Eraser",
+  "homepage": "https://eraser.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://app.eraser.io/api/mcp"
+    }
+  }
+}

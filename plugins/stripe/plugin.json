@@ -1,0 +1,16 @@
+{
+  "name": "stripe",
+  "displayName": "Stripe",
+  "description": "Work with payments, invoices and customer billing.",
+  "category": "finance",
+  "author": "Stripe",
+  "homepage": "https://stripe.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.stripe.com/"
+    }
+  }
+}

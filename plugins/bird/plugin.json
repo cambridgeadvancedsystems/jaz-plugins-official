@@ -1,0 +1,16 @@
+{
+  "name": "bird",
+  "displayName": "Bird",
+  "description": "Work with business messaging and customer communication.",
+  "category": "customer-support",
+  "author": "Bird",
+  "homepage": "https://www.bird.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.bird.com/"
+    }
+  }
+}

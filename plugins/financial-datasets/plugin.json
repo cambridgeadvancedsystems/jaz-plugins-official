@@ -1,0 +1,16 @@
+{
+  "name": "financial-datasets",
+  "displayName": "Financial Datasets",
+  "description": "Query financial statements and market data.",
+  "category": "finance",
+  "author": "Financial Datasets, Inc.",
+  "homepage": "https://www.financialdatasets.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.financialdatasets.ai/"
+    }
+  }
+}

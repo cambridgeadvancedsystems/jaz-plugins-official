@@ -1,0 +1,16 @@
+{
+  "name": "descript",
+  "displayName": "Descript",
+  "description": "Work with audio and video projects and transcripts.",
+  "category": "design",
+  "author": "Descript",
+  "homepage": "https://descript.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.descript.com/v2/mcp"
+    }
+  }
+}

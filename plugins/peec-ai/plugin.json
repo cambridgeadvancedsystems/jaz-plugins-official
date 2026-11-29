@@ -1,0 +1,16 @@
+{
+  "name": "peec-ai",
+  "displayName": "Peec AI",
+  "description": "Monitor how AI search engines mention brands.",
+  "category": "marketing",
+  "author": "Peec AI",
+  "homepage": "https://peec.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.peec.ai/mcp"
+    }
+  }
+}

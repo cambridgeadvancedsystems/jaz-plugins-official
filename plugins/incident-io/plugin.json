@@ -1,0 +1,16 @@
+{
+  "name": "incident-io",
+  "displayName": "incident.io",
+  "description": "Review incidents, responders and follow-up actions.",
+  "category": "developer-tools",
+  "author": "incident.io",
+  "homepage": "https://incident.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.incident.io/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "attio",
+  "displayName": "Attio",
+  "description": "Work with CRM records, relationships and lists.",
+  "category": "crm",
+  "author": "Attio",
+  "homepage": "https://attio.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.attio.com/mcp"
+    }
+  }
+}

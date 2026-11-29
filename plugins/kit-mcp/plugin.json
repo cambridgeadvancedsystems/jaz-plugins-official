@@ -1,0 +1,16 @@
+{
+  "name": "kit-mcp",
+  "displayName": "Kit",
+  "description": "Work with creator email marketing and subscribers.",
+  "category": "marketing",
+  "author": "Kit, Inc.",
+  "homepage": "https://kit.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://app.kit.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "brightcove",
+  "displayName": "Brightcove",
+  "description": "Access video library and streaming workflows.",
+  "category": "developer-tools",
+  "author": "Brightcove",
+  "homepage": "https://www.brightcove.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.brightcove.com/mcp"
+    }
+  }
+}

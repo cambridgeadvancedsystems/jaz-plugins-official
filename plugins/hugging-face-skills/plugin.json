@@ -1,0 +1,10 @@
+{
+  "name": "hugging-face-skills",
+  "displayName": "Hugging Face Skills",
+  "description": "Build and deploy Gradio applications on Hugging Face Spaces.",
+  "category": "ai",
+  "author": "Hugging Face",
+  "homepage": "https://github.com/huggingface/skills",
+  "execution": "cloud",
+  "privacy": "org"
+}

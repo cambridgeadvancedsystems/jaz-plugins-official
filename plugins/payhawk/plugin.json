@@ -1,0 +1,16 @@
+{
+  "name": "payhawk",
+  "displayName": "Payhawk",
+  "description": "Work with company cards, invoices and expenses.",
+  "category": "finance",
+  "author": "Payhawk",
+  "homepage": "https://payhawk.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.payhawk.com/mcp"
+    }
+  }
+}

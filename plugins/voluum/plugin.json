@@ -1,0 +1,16 @@
+{
+  "name": "voluum",
+  "displayName": "Voluum",
+  "description": "Analyze advertising and campaign tracking data.",
+  "category": "marketing",
+  "author": "Voluum",
+  "homepage": "https://voluum.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.voluum.com/mcp"
+    }
+  }
+}

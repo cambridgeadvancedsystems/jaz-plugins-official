@@ -1,0 +1,16 @@
+{
+  "name": "aleph",
+  "displayName": "Aleph",
+  "description": "Work with financial planning and connected spreadsheets.",
+  "category": "finance",
+  "author": "Aleph",
+  "homepage": "https://getaleph.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.getaleph.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "zip",
+  "displayName": "Zip",
+  "description": "Work with procurement and spend requests.",
+  "category": "finance",
+  "author": "Zip",
+  "homepage": "https://zip.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.zip.com/mcp"
+    }
+  }
+}

@@ -10,3 +10,15 @@ Official plugin marketplace for Jaz.
 - **Zoom** (`plugins/zoom`) — Zoom meeting recordings and transcripts MCP server (`https://mcp.zoom.us/mcp/zoom/streamable`).
 - **Jaz Skills** (`plugins/jaz-skills`) — Core Jaz workflow skills.
 - **Revit Viewer** (`plugins/revit-view-extract`) — Local Revit 2024 engineering extraction and saved-mesh viewing. [Source and native releases](https://github.com/cambridgeadvancedsystems/revit-view-extract).
+
+## Provider plugins
+
+The shared manifest supports existing Jaz and Cloud clients. Updated Jaz also loads the provider extension from this repository. [Shared catalog](.agents/plugins/marketplace.json) · [Provider catalog](.jaz-plugin/marketplace.json)
+
+- OAuth plugins use the publisher's Streamable HTTP endpoint and published OAuth metadata for PKCE and dynamic registration.
+- Public plugins expose tools without credentials. API-key plugins use the provider's documented header and prompt for a key after installation in Jaz Local.
+- Skills are packaged with their upstream revision and license.
+
+Publisher sources and live discovery evidence are recorded by plugin ID, last checked 29 November 2026. The OAuth evidence covers public metadata before sign-in. [Evidence](catalog-evidence.json)
+
+Run `python3 scripts/test-catalog.py` to check package shape, supported auth, categories, and unique IDs and endpoints.

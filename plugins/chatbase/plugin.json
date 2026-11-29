@@ -1,0 +1,16 @@
+{
+  "name": "chatbase",
+  "displayName": "Chatbase",
+  "description": "Manage support agents and review conversations.",
+  "category": "customer-support",
+  "author": "Chatbase",
+  "homepage": "https://www.chatbase.co/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.chatbase.co/api/mcp"
+    }
+  }
+}

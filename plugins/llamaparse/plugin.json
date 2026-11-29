@@ -1,0 +1,16 @@
+{
+  "name": "llamaparse",
+  "displayName": "LlamaParse",
+  "description": "Parse complex documents into machine-readable text.",
+  "category": "ai",
+  "author": "LlamaIndex",
+  "homepage": "https://llamaindex.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.llamaindex.ai/mcp"
+    }
+  }
+}

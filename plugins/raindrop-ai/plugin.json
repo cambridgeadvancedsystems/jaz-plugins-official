@@ -1,0 +1,16 @@
+{
+  "name": "raindrop-ai",
+  "displayName": "Raindrop",
+  "description": "Debug and monitor AI application behavior.",
+  "category": "ai",
+  "author": "Raindrop",
+  "homepage": "https://raindrop.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.raindrop.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "betterstack",
+  "displayName": "Better Stack",
+  "description": "Search logs, check uptime monitors and review incidents.",
+  "category": "developer-tools",
+  "author": "Better Stack, Inc.",
+  "homepage": "https://betterstack.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.betterstack.com/"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "aws-knowledge",
+  "displayName": "AWS Knowledge",
+  "description": "Search official AWS documentation and architecture guidance.",
+  "category": "cloud",
+  "author": "Amazon Web Services",
+  "homepage": "https://aws.amazon.com/",
+  "execution": "cloud",
+  "privacy": "org",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://knowledge-mcp.global.api.aws"
+    }
+  },
+  "mcpAuth": "public"
+}

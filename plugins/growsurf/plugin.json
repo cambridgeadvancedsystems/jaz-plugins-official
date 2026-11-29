@@ -1,0 +1,16 @@
+{
+  "name": "growsurf",
+  "displayName": "GrowSurf",
+  "description": "Work with customer referral campaigns.",
+  "category": "marketing",
+  "author": "GrowSurf",
+  "homepage": "https://growsurf.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.growsurf.com/"
+    }
+  }
+}

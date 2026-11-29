@@ -1,0 +1,16 @@
+{
+  "name": "botify-mcp",
+  "displayName": "Botify MCP",
+  "description": "Investigate technical SEO and search visibility.",
+  "category": "marketing",
+  "author": "Botify",
+  "homepage": "https://www.botify.com/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://mcp.botify.com/"
+    }
+  }
+}

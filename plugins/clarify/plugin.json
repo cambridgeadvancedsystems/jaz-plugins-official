@@ -1,0 +1,16 @@
+{
+  "name": "clarify",
+  "displayName": "Clarify",
+  "description": "Work with contacts, accounts and sales opportunities.",
+  "category": "crm",
+  "author": "Clarify",
+  "homepage": "https://www.clarify.ai/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://api.clarify.ai/mcp"
+    }
+  }
+}

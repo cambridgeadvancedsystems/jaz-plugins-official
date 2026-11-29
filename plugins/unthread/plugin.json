@@ -1,0 +1,16 @@
+{
+  "name": "unthread",
+  "displayName": "Unthread",
+  "description": "Work with help desk conversations and support tickets.",
+  "category": "customer-support",
+  "author": "Unthread",
+  "homepage": "https://unthread.io/",
+  "execution": "cloud",
+  "privacy": "personal",
+  "mcpServers": {
+    "main": {
+      "type": "http",
+      "url": "https://app.unthread.io/api/mcp"
+    }
+  }
+}
