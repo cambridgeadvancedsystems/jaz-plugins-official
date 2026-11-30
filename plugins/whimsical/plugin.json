@@ -5,6 +5,7 @@
   "category": "design",
   "author": "Whimsical",
   "homepage": "https://whimsical.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

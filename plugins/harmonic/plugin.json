@@ -5,6 +5,7 @@
   "category": "data",
   "author": "Harmonic",
   "homepage": "https://harmonic.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

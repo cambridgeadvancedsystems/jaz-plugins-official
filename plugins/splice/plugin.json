@@ -5,6 +5,7 @@
   "category": "design",
   "author": "Splice",
   "homepage": "https://splice.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

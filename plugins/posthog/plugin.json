@@ -5,6 +5,7 @@
   "category": "analytics",
   "author": "PostHog",
   "homepage": "https://posthog.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

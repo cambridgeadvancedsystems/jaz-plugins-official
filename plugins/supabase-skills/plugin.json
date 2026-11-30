@@ -5,6 +5,8 @@
   "category": "data",
   "author": "Supabase",
   "homepage": "https://github.com/supabase/agent-skills",
+  "repository": "https://github.com/supabase/agent-skills",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "org"
 }

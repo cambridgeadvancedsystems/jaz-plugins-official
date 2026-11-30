@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Readwise Inc.",
   "homepage": "https://readwise.io/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

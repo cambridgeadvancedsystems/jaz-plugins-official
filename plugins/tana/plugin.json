@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Tana Labs, Inc.",
   "homepage": "https://tana.inc/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

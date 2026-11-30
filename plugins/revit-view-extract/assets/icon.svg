@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="currentColor" role="img" aria-label="Revit Viewer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 40 40" fill="currentColor" role="img" aria-label="Revit Viewer">
   <title>Revit Viewer</title>
+  <rect x="-4" y="-4" width="40" height="40" rx="8" fill="#f5f6f7"/>
   <path fill-rule="evenodd" d="M5 1h14l7 6v6l-6 4 7 6h-8l-6-7h-2v7H5V1Zm6 5v5h6l3-2V8l-3-2h-6Z"/>
   <path d="M2 26h1l1 3 1-3h1l-1.5 5h-1L2 26Z"/>
   <path d="M7 26h1v5H7z"/>

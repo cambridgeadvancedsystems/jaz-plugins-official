@@ -4,7 +4,8 @@
   "description": "Search stock images and creative assets.",
   "category": "design",
   "author": "Shutterstock",
-  "homepage": "https://www.shutterstock.com/",
+  "homepage": "https://www.shutterstock.com/help/en/articles/16108810-connect-ai-assistants-to-shutterstock",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "org",
   "mcpServers": {

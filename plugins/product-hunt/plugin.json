@@ -4,7 +4,8 @@
   "description": "Browse product launches and related information.",
   "category": "data",
   "author": "Product Hunt, Inc.",
-  "homepage": "https://www.producthunt.com/",
+  "homepage": "https://www.producthunt.com/mcp/install",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "org",
   "mcpServers": {

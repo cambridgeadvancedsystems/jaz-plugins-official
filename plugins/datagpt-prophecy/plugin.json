@@ -5,6 +5,7 @@
   "category": "data",
   "author": "Prophecy",
   "homepage": "https://www.prophecy.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

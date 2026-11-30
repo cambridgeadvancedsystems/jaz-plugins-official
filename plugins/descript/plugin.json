@@ -5,6 +5,8 @@
   "category": "design",
   "author": "Descript",
   "homepage": "https://descript.com/",
+  "repository": "https://github.com/descriptinc/descript-mcp",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

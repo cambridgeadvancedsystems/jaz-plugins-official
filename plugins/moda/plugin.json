@@ -5,6 +5,7 @@
   "category": "design",
   "author": "Moda",
   "homepage": "https://moda.app/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

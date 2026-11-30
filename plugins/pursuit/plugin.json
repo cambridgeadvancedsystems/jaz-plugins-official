@@ -5,6 +5,7 @@
   "category": "sales",
   "author": "Pursuit Markets Inc",
   "homepage": "https://pursuit.us/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

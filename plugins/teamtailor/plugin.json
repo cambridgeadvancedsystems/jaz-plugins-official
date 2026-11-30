@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Teamtailor",
   "homepage": "https://teamtailor.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

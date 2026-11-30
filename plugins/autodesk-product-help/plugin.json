@@ -4,7 +4,8 @@
   "description": "Search Autodesk product help and technical documentation.",
   "category": "design",
   "author": "Autodesk, Inc.",
-  "homepage": "https://www.autodesk.com/",
+  "homepage": "https://help.autodesk.com/view/ADSKMCP/ENU/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "org",
   "mcpServers": {

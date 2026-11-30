@@ -5,6 +5,8 @@
   "category": "developer-tools",
   "author": "Context7",
   "homepage": "https://context7.com/docs/resources/all-clients",
+  "repository": "https://github.com/upstash/context7",
+  "logo": "./assets/icon.svg",
   "execution": "device",
   "privacy": "personal",
   "mcpServers": {

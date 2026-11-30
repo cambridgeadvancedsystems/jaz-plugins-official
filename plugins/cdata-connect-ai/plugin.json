@@ -5,6 +5,7 @@
   "category": "data",
   "author": "CData",
   "homepage": "https://www.cdata.com/ai",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

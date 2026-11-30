@@ -5,6 +5,7 @@
   "category": "marketing",
   "author": "Metricool",
   "homepage": "https://metricool.com/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

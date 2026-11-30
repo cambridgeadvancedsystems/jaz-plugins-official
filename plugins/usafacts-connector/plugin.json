@@ -5,6 +5,7 @@
   "category": "data",
   "author": "USAFacts",
   "homepage": "https://usafacts.org/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "org",
   "mcpServers": {

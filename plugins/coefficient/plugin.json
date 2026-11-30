@@ -4,7 +4,8 @@
   "description": "Work with connected spreadsheet data and reports.",
   "category": "data",
   "author": "Coefficient",
-  "homepage": "https://coefficient.io/",
+  "homepage": "https://coefficient.io/superagent",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

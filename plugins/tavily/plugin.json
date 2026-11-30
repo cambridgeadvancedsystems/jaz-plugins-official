@@ -5,6 +5,7 @@
   "category": "ai",
   "author": "Tavily",
   "homepage": "https://www.tavily.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

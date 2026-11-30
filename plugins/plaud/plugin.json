@@ -5,6 +5,7 @@
   "category": "meetings",
   "author": "Plaud",
   "homepage": "https://www.plaud.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

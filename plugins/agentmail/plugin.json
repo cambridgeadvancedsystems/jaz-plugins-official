@@ -5,6 +5,7 @@
   "category": "ai",
   "author": "AgentMail, Inc.",
   "homepage": "https://www.agentmail.to/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Gem",
   "homepage": "https://www.gem.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "analytics",
   "author": "Windsor.ai",
   "homepage": "https://windsor.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

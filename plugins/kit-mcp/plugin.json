@@ -5,6 +5,7 @@
   "category": "marketing",
   "author": "Kit, Inc.",
   "homepage": "https://kit.com/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

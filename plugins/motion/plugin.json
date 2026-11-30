@@ -5,6 +5,7 @@
   "category": "analytics",
   "author": "Motion Creative Analytics",
   "homepage": "https://motionapp.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

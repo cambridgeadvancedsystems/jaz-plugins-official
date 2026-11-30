@@ -5,6 +5,7 @@
   "category": "meetings",
   "author": "Fireflies AI Corp",
   "homepage": "https://fireflies.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

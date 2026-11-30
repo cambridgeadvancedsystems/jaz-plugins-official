@@ -5,6 +5,7 @@
   "category": "developer-tools",
   "author": "SmartBear",
   "homepage": "https://smartbear.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

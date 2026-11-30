@@ -5,6 +5,7 @@
   "category": "finance",
   "author": "Abacum",
   "homepage": "https://www.abacum.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

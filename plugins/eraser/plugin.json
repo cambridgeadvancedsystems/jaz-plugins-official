@@ -5,6 +5,7 @@
   "category": "developer-tools",
   "author": "Eraser",
   "homepage": "https://eraser.io/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

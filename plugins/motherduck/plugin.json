@@ -5,6 +5,7 @@
   "category": "data",
   "author": "MotherDuck Corporation",
   "homepage": "https://motherduck.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

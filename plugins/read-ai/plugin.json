@@ -5,6 +5,7 @@
   "category": "meetings",
   "author": "Read AI",
   "homepage": "https://read.ai/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

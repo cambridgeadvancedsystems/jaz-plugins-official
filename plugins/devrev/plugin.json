@@ -4,7 +4,8 @@
   "description": "Work with support tickets and product records.",
   "category": "customer-support",
   "author": "DevRev",
-  "homepage": "https://devrev.ai/",
+  "homepage": "https://support.devrev.ai/en-US/devrev/article/ART-21859",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

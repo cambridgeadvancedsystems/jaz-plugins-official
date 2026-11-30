@@ -5,6 +5,7 @@
   "category": "meetings",
   "author": "Fathom",
   "homepage": "https://fathom.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

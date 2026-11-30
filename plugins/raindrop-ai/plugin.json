@@ -5,6 +5,7 @@
   "category": "ai",
   "author": "Raindrop",
   "homepage": "https://raindrop.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

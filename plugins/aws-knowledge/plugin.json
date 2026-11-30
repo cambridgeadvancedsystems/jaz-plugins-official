@@ -4,7 +4,8 @@
   "description": "Search official AWS documentation and architecture guidance.",
   "category": "cloud",
   "author": "Amazon Web Services",
-  "homepage": "https://aws.amazon.com/",
+  "homepage": "https://aws.amazon.com/about-aws/whats-new/2025/10/aws-knowledge-mcp-server-generally-available/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "org",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "XTILES INC.",
   "homepage": "https://xtiles.app/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

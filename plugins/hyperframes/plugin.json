@@ -5,6 +5,8 @@
   "category": "design",
   "author": "HeyGen Technologies",
   "homepage": "https://www.heygen.com/",
+  "repository": "https://github.com/heygen-com/hyperframes",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

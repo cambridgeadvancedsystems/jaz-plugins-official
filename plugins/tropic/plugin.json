@@ -5,6 +5,7 @@
   "category": "finance",
   "author": "Tropic",
   "homepage": "https://www.tropicapp.io/mcp-demo",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

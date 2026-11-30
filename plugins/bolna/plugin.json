@@ -5,6 +5,7 @@
   "category": "ai",
   "author": "Bolna",
   "homepage": "https://bolna.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

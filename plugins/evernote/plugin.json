@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Evernote",
   "homepage": "https://evernote.com/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

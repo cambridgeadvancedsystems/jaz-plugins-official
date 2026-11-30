@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Calendly",
   "homepage": "https://calendly.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

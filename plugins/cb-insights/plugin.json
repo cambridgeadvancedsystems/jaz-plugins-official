@@ -4,7 +4,9 @@
   "description": "Research companies, markets and technology trends.",
   "category": "data",
   "author": "CB Insights",
-  "homepage": "https://www.cbinsights.com/",
+  "homepage": "https://www.cbinsights.com/mcp-integration/",
+  "repository": "https://github.com/cbinsights/cbi-mcp-server",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

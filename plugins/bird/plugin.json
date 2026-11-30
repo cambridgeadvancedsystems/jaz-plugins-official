@@ -5,6 +5,7 @@
   "category": "customer-support",
   "author": "Bird",
   "homepage": "https://www.bird.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

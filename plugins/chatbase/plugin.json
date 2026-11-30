@@ -5,6 +5,7 @@
   "category": "customer-support",
   "author": "Chatbase",
   "homepage": "https://www.chatbase.co/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

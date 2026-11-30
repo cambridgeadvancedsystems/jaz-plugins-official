@@ -4,7 +4,8 @@
   "description": "Work with banking workflows and account data.",
   "category": "finance",
   "author": "nCino",
-  "homepage": "https://www.ncino.com/",
+  "homepage": "https://developer.ncino.com/ncino-mcp/docs/ncino-mcp",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

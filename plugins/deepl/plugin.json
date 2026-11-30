@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "DeepL",
   "homepage": "https://deepl.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

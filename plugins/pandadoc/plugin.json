@@ -4,7 +4,8 @@
   "description": "Work with proposals, documents and signatures.",
   "category": "productivity",
   "author": "PandaDoc",
-  "homepage": "https://www.pandadoc.com/",
+  "homepage": "https://developers.pandadoc.com/docs/getting-started-with-mcp",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

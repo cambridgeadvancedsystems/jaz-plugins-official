@@ -4,7 +4,8 @@
   "description": "Work with digital content and content models.",
   "category": "developer-tools",
   "author": "Agility CMS",
-  "homepage": "https://agilitycms.com/",
+  "homepage": "https://agilitycms.com/docs",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

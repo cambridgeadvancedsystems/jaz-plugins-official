@@ -5,6 +5,7 @@
   "category": "crm",
   "author": "Clarify",
   "homepage": "https://www.clarify.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

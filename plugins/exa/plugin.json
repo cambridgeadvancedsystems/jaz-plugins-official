@@ -5,6 +5,7 @@
   "category": "ai",
   "author": "Exa",
   "homepage": "https://exa.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "org",
   "mcpServers": {

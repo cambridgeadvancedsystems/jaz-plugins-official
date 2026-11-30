@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Wispr Flow",
   "homepage": "https://wisprflow.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "cloud",
   "author": "Archera.ai",
   "homepage": "https://archera.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

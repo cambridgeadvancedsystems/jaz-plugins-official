@@ -5,6 +5,7 @@
   "category": "design",
   "author": "Plus Docs, Inc.",
   "homepage": "https://plusai.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

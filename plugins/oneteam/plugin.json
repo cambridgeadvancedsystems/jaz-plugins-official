@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Oneteam",
   "homepage": "https://www.oneteam.io/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

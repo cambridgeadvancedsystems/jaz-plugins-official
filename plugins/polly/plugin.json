@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Polly",
   "homepage": "https://www.polly.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

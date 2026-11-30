@@ -5,6 +5,8 @@
   "category": "ai",
   "author": "Hugging Face",
   "homepage": "https://github.com/huggingface/skills",
+  "repository": "https://github.com/huggingface/skills",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "org"
 }

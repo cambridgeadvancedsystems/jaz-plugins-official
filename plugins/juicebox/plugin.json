@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Juicebox",
   "homepage": "https://juicebox.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

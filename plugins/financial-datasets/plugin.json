@@ -5,6 +5,7 @@
   "category": "finance",
   "author": "Financial Datasets, Inc.",
   "homepage": "https://www.financialdatasets.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

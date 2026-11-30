@@ -5,6 +5,7 @@
   "category": "design",
   "author": "Press Play Labs, Inc.",
   "homepage": "https://heyeddie.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

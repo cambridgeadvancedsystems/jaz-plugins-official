@@ -5,6 +5,7 @@
   "category": "finance",
   "author": "freee K.K.",
   "homepage": "https://corp.freee.co.jp/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

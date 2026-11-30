@@ -5,6 +5,7 @@
   "category": "data",
   "author": "Allium Labs",
   "homepage": "https://www.allium.so/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

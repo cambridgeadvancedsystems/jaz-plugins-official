@@ -5,6 +5,7 @@
   "category": "finance",
   "author": "Alpha Vantage Inc",
   "homepage": "https://alphavantage.co/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

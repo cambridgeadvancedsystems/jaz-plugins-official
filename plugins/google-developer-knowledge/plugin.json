@@ -5,6 +5,7 @@
   "category": "developer-tools",
   "author": "Google",
   "homepage": "https://developers.google.com/knowledge/mcp",
+  "logo": "./assets/icon.png",
   "execution": "device",
   "privacy": "personal",
   "mcpServers": {

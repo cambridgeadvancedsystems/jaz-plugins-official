@@ -5,6 +5,7 @@
   "category": "analytics",
   "author": "Polar Analytics",
   "homepage": "https://www.polaranalytics.com/ai/mcp",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

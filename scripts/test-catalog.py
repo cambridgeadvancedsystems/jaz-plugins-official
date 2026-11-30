@@ -5,6 +5,7 @@ import json
 import re
 import unittest
 import unicodedata
+from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 LEGACY = {"crm", "granola", "jaz-skills", "revit-view-extract", "tasks", "zoom"}
@@ -56,6 +57,19 @@ class MarketplaceTest(unittest.TestCase):
                     manifest = path / ".claude-plugin/plugin.json"
                 plugin = read(manifest)
                 self.assertEqual(plugin["name"], name)
+                logo_path = plugin.get("logo") or read(path / ".claude-plugin/plugin.json")["logo"]
+                self.assertRegex(logo_path, r"^\./assets/[^/]+\.(svg|png|webp)$")
+                logo = path / logo_path
+                self.assertEqual(logo.resolve(), logo)
+                image = logo.read_bytes()
+                self.assertLessEqual(len(image), 128 << 10)
+                if logo.suffix == ".svg":
+                    self.assertEqual(ElementTree.fromstring(image).tag, "{http://www.w3.org/2000/svg}svg")
+                elif logo.suffix == ".png":
+                    self.assertTrue(image.startswith(b"\x89PNG\r\n\x1a\n") and image[-8:-4] == b"IEND")
+                else:
+                    self.assertTrue(image[:4] == b"RIFF" and image[8:12] == b"WEBP")
+                https(plugin.get("repository") or plugin["homepage"])
                 if name in LEGACY:
                     mcp_file = path / ".mcp.json"
                     if mcp_file.exists():
@@ -78,6 +92,7 @@ class MarketplaceTest(unittest.TestCase):
 
                 proof = evidence[name]
                 https(proof["source"])
+                https(proof["logo"])
                 servers = plugin.get("mcpServers")
                 auth = plugin.get("mcpAuth")
                 self.assertIn(auth, (None, "public", "api_key"))

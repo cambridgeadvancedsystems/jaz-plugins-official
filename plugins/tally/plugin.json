@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Tally Forms",
   "homepage": "https://tally.so/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

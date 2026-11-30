@@ -5,6 +5,7 @@
   "category": "sales",
   "author": "Onfire",
   "homepage": "https://onfire.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

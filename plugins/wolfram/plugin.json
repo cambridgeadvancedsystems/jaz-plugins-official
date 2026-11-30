@@ -5,6 +5,7 @@
   "category": "ai",
   "author": "Wolfram Research",
   "homepage": "https://www.wolfram.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "org",
   "mcpServers": {

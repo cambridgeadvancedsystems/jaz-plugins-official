@@ -4,7 +4,8 @@
   "description": "Research companies and sales prospects using D&B data.",
   "category": "sales",
   "author": "Dun & Bradstreet",
-  "homepage": "https://www.dnb.com/",
+  "homepage": "https://www.dnb.com/en-us/products/dnb-hoovers.html",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "analytics",
   "author": "Sisense Inc.",
   "homepage": "https://sisense.com/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

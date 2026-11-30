@@ -5,6 +5,7 @@
   "category": "finance",
   "author": "Qonto",
   "homepage": "https://qonto.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Linear (Linear Orbit, Inc.)",
   "homepage": "https://linear.app/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

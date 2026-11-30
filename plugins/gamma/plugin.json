@@ -4,7 +4,8 @@
   "description": "Create and manage presentations, documents and web pages.",
   "category": "design",
   "author": "Gamma",
-  "homepage": "https://gamma.app/about",
+  "homepage": "https://help.gamma.app/en/articles/13943863-how-do-i-use-gamma-with-outbound-connectors-and-integrations",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

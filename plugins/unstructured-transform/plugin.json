@@ -5,6 +5,7 @@
   "category": "developer-tools",
   "author": "Unstructured",
   "homepage": "https://unstructured.io/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

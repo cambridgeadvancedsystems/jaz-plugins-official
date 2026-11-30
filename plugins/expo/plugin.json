@@ -5,6 +5,7 @@
   "category": "developer-tools",
   "author": "Expo",
   "homepage": "https://expo.dev/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

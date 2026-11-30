@@ -5,6 +5,7 @@
   "category": "meetings",
   "author": "Circleback",
   "homepage": "https://circleback.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "meetings",
   "author": "Tactiq",
   "homepage": "https://tactiq.io/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

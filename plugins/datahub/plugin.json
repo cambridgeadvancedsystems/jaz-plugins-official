@@ -5,6 +5,7 @@
   "category": "data",
   "author": "Acryl Data, Inc.",
   "homepage": "https://datahub.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

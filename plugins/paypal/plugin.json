@@ -4,7 +4,8 @@
   "description": "Work with PayPal payments and account operations.",
   "category": "finance",
   "author": "PayPal",
-  "homepage": "https://paypal.com/",
+  "homepage": "https://developer.paypal.com/ai-tools/mcp-server/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

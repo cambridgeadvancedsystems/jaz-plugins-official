@@ -19,6 +19,6 @@ The shared manifest supports existing Jaz and Cloud clients. Updated Jaz also lo
 - Public plugins expose tools without credentials. API-key plugins use the provider's documented header and prompt for a key after installation in Jaz Local.
 - Skills are packaged with their upstream revision and license.
 
-Publisher sources and live discovery evidence are recorded by plugin ID, last checked 29 November 2026. The OAuth evidence covers public metadata before sign-in. [Evidence](catalog-evidence.json)
+Provider logos are bundled in each plugin package. Artwork sources and live discovery evidence are recorded by plugin ID. The OAuth evidence covers public metadata before sign-in. [Evidence](catalog-evidence.json)
 
-Run `python3 scripts/test-catalog.py` to check package shape, supported auth, categories, and unique IDs and endpoints.
+Run `python3 scripts/test-catalog.py` to check package shape, bundled logos, supported auth, categories, and unique IDs and endpoints.

@@ -4,7 +4,8 @@
   "description": "Manage product planning and roadmaps.",
   "category": "productivity",
   "author": "Craft.io",
-  "homepage": "https://craft.io/",
+  "homepage": "https://help.craft.io/en/articles/15202383-craft-io-mcp-server",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "sales",
   "author": "Seamless",
   "homepage": "https://seamless.ai/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

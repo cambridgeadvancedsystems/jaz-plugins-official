@@ -4,7 +4,8 @@
   "description": "Create, find and update Canva designs.",
   "category": "design",
   "author": "Canva",
-  "homepage": "https://canva.com/",
+  "homepage": "https://www.canva.dev/docs/apps/mcp/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

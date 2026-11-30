@@ -4,7 +4,8 @@
   "description": "Work with shipping information and labels.",
   "category": "commerce",
   "author": "Shippo",
-  "homepage": "https://shippo.com/",
+  "homepage": "https://goshippo.com/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "finance",
   "author": "Addepar",
   "homepage": "https://addepar.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

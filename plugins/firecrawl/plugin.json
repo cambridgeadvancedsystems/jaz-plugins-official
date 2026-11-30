@@ -4,7 +4,9 @@
   "description": "Search and extract structured information from web pages.",
   "category": "ai",
   "author": "Firecrawl",
-  "homepage": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "homepage": "https://docs.firecrawl.dev/mcp-server",
+  "repository": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "logo": "./assets/icon.png",
   "execution": "device",
   "privacy": "personal",
   "mcpServers": {

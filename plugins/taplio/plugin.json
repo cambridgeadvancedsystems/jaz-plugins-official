@@ -5,6 +5,7 @@
   "category": "marketing",
   "author": "Taplio",
   "homepage": "https://taplio.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

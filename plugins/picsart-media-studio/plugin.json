@@ -5,6 +5,7 @@
   "category": "design",
   "author": "PicsArt, Inc.",
   "homepage": "https://picsart.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

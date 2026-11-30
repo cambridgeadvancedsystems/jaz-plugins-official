@@ -5,6 +5,7 @@
   "category": "customer-support",
   "author": "Quo",
   "homepage": "https://quo.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

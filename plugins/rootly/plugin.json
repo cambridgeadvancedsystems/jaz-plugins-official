@@ -5,6 +5,7 @@
   "category": "developer-tools",
   "author": "Rootly",
   "homepage": "https://rootly.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

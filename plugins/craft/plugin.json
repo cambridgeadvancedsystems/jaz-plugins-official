@@ -1,10 +1,11 @@
 {
   "name": "craft",
-  "displayName": "Craft",
+  "displayName": "Craft Docs",
   "description": "Work with Craft documents and tasks.",
   "category": "productivity",
   "author": "Craft Docs Ltd",
-  "homepage": "https://www.craft.do/",
+  "homepage": "https://www.craft.do/imagine/guide/mcp",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "developer-tools",
   "author": "Jam",
   "homepage": "https://jam.dev/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

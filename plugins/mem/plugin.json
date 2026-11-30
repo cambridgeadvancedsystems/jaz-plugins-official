@@ -5,6 +5,7 @@
   "category": "productivity",
   "author": "Mem Labs, Inc.",
   "homepage": "https://get.mem.ai/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

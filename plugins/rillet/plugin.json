@@ -5,6 +5,7 @@
   "category": "finance",
   "author": "Rillet",
   "homepage": "https://www.rillet.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

@@ -5,6 +5,7 @@
   "category": "sales",
   "author": "FullEnrich",
   "homepage": "https://fullenrich.com/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

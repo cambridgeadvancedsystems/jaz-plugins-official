@@ -5,6 +5,7 @@
   "category": "sales",
   "author": "Clay",
   "homepage": "https://clay.com/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

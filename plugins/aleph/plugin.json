@@ -5,6 +5,7 @@
   "category": "finance",
   "author": "Aleph",
   "homepage": "https://getaleph.com/",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

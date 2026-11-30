@@ -4,7 +4,8 @@
   "description": "Find and run IFTTT automations.",
   "category": "productivity",
   "author": "IFTTT, Inc.",
-  "homepage": "https://ifttt.com/",
+  "homepage": "https://ifttt.ai/",
+  "logo": "./assets/icon.svg",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

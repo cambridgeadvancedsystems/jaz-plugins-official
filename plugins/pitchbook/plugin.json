@@ -4,7 +4,8 @@
   "description": "Research companies, funds, investments and deal activity.",
   "category": "finance",
   "author": "PitchBook",
-  "homepage": "https://www.pitchbook.com/",
+  "homepage": "https://pitchbook.com/help/getting-started-with-pitchbook-premium-connector",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

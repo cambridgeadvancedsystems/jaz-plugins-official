@@ -4,7 +4,9 @@
   "description": "Read and update content models and entries.",
   "category": "developer-tools",
   "author": "Contentful Inc.",
-  "homepage": "https://www.contentful.com/",
+  "homepage": "https://www.contentful.com/developers/docs/tools/mcp-server/",
+  "repository": "https://github.com/contentful/contentful-mcp-server",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {

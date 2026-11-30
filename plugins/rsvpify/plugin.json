@@ -4,7 +4,8 @@
   "description": "Manage event registration and guest information.",
   "category": "productivity",
   "author": "RSVPify Inc.",
-  "homepage": "https://rsvpify.com/",
+  "homepage": "https://support.rsvpify.com/en/articles/17299628-september-25-2026-connect-your-ai-tool-to-rsvpify-with-the-rsvpify-mcp",
+  "logo": "./assets/icon.png",
   "execution": "cloud",
   "privacy": "personal",
   "mcpServers": {
